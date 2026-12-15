@@ -1,0 +1,45 @@
+{
+  "id": "sandstone",
+  "name": "Sandstone",
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Compaction and cementation of sand-sized grains",
+    "environment": "Rivers, deserts, beaches, deltas, shallow marine"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 25, "percent_max": 95 },
+      { "mineral": "Feldspar", "percent_min": 0, "percent_max": 25 },
+      { "mineral": "Lithic fragments", "percent_min": 0, "percent_max": 25 }
+    ],
+    "accessory_minerals": ["Mica", "Heavy minerals", "Clay matrix"],
+    "chemistry_note": "Cement may be silica, calcite, iron oxide or clay; cement governs strength"
+  },
+  "texture": {
+    "description": "Clastic, grains 0.0625-2 mm, variable sorting and rounding",
+    "grain_size": "Fine to coarse sand",
+    "fabric": "Bedded, cross-bedded",
+    "colour": "Buff, red, brown, grey"
+  },
+  "physical": {
+    "density": { "min": 2000, "max": 2650, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 25, "unit": "%" },
+    "mohs_hardness": { "min": 6, "max": 7, "unit": "Mohs", "note": "Quartz grains; rock strength depends on cement" }
+  },
+  "mechanical": {
+    "ucs": { "min": 20, "max": 170, "unit": "MPa" },
+    "tensile_strength": { "min": 2, "max": 15, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 60, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Loses cement and disaggregates; friable when poorly cemented",
+    "discontinuities": "Bedding, cross-bedding, orthogonal joints",
+    "engineering_uses": ["Building stone", "Aggregate", "Aquifers and reservoirs", "Foundations"],
+    "hazards": ["Wedge and toppling failures on bedding", "Silicosis risk from dust", "Strength loss when saturated"]
+  },
+  "occurrences": ["Colorado Plateau, USA", "Sydney Basin, Australia", "Bunter, UK", "Nubian sandstone, Egypt"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

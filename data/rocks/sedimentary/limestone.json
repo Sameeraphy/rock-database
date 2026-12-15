@@ -1,0 +1,44 @@
+{
+  "id": "limestone",
+  "name": "Limestone",
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Accumulation and lithification of calcium carbonate from organisms or chemical precipitation",
+    "environment": "Shallow warm marine platforms, reefs, lakes, caves"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite", "percent_min": 50, "percent_max": 100 },
+      { "mineral": "Dolomite", "percent_min": 0, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Quartz", "Clay minerals", "Pyrite", "Chert"],
+    "chemistry_note": "CaCO3 > 50%; reacts with dilute HCl"
+  },
+  "texture": {
+    "description": "Bioclastic, oolitic, micritic or crystalline",
+    "grain_size": "Micrite to coarse sparite",
+    "fabric": "Bedded, sometimes massive",
+    "colour": "White, grey, cream, buff"
+  },
+  "physical": {
+    "density": { "min": 2300, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 20, "unit": "%", "note": "Highly variable; chalk can be >40%" },
+    "mohs_hardness": { "min": 3, "max": 4, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 30, "max": 250, "unit": "MPa" },
+    "tensile_strength": { "min": 3, "max": 20, "unit": "MPa" },
+    "youngs_modulus": { "min": 10, "max": 80, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R6",
+    "weathering_behaviour": "Dissolves in slightly acidic water (karst)",
+    "discontinuities": "Bedding planes, joints widened by solution",
+    "engineering_uses": ["Cement feedstock", "Aggregate", "Dimension stone", "Foundations (if sound)"],
+    "hazards": ["Karst: sinkholes and caves", "Groundwater inflow into tunnels", "Solution-widened joints"]
+  },
+  "occurrences": ["Dolomites, Italy", "Yucatan, Mexico", "Dover chalk cliffs, UK", "South China karst"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

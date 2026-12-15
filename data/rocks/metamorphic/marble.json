@@ -1,0 +1,45 @@
+{
+  "id": "marble",
+  "name": "Marble",
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Recrystallisation of carbonate rock under heat and pressure",
+    "environment": "Contact aureoles and regional metamorphic belts",
+    "protolith": "Limestone or dolostone",
+    "metamorphic_grade": "Low to high"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite", "percent_min": 50, "percent_max": 100 },
+      { "mineral": "Dolomite", "percent_min": 0, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Graphite", "Phlogopite", "Tremolite", "Diopside", "Serpentine"]
+  },
+  "texture": {
+    "description": "Granoblastic interlocking carbonate crystals",
+    "grain_size": "Fine to coarse crystalline",
+    "fabric": "Massive, sometimes banded or veined",
+    "colour": "White, grey, pink, green, black"
+  },
+  "physical": {
+    "density": { "min": 2600, "max": 2800, "unit": "kg/m3" },
+    "porosity": { "min": 0.3, "max": 2, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 4, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 50, "max": 200, "unit": "MPa" },
+    "tensile_strength": { "min": 5, "max": 15, "unit": "MPa" },
+    "youngs_modulus": { "min": 30, "max": 80, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Soluble in acidic water; thermal bowing of cladding panels",
+    "discontinuities": "Foliation-free but jointed; veins act as weak planes",
+    "engineering_uses": ["Dimension stone and cladding", "Sculpture", "Lime production"],
+    "hazards": ["Karst-like solution", "Strength loss in outdoor cladding", "Acid rain etching"]
+  },
+  "occurrences": ["Carrara, Italy", "Pentelic, Greece", "Vermont, USA", "Makrana, India"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "gneiss",
+  "name": "Gneiss",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "High-grade regional metamorphism producing compositional banding",
+    "environment": "Continental collision zones, deep crust, shields",
+    "protolith": "Granite, sedimentary or igneous rocks",
+    "metamorphic_grade": "Medium to high"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 20, "percent_max": 40 },
+      { "mineral": "Feldspar", "percent_min": 30, "percent_max": 60 },
+      { "mineral": "Biotite / hornblende", "percent_min": 5, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Garnet", "Muscovite", "Sillimanite", "Kyanite"]
+  },
+  "texture": {
+    "description": "Gneissic banding of light and dark minerals",
+    "grain_size": "Medium to coarse",
+    "fabric": "Foliated, anisotropic",
+    "colour": "Banded grey, pink, black"
+  },
+  "physical": {
+    "density": { "min": 2600, "max": 2900, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 1.5, "unit": "%" },
+    "mohs_hardness": { "min": 6, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 80, "max": 250, "unit": "MPa" },
+    "tensile_strength": { "min": 5, "max": 20, "unit": "MPa" },
+    "youngs_modulus": { "min": 30, "max": 80, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Mica-rich bands weather preferentially",
+    "discontinuities": "Foliation planes control slope and tunnel stability; strength depends on foliation angle",
+    "engineering_uses": ["Aggregate", "Foundations", "Dimension stone", "Tunnelling host rock"],
+    "hazards": ["Foliation-controlled sliding", "Anisotropic deformation", "Rockburst in deep tunnels"]
+  },
+  "occurrences": ["Canadian Shield", "Acasta Gneiss, Canada", "Scottish Highlands", "Alps"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

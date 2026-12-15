@@ -1,0 +1,45 @@
+{
+  "id": "shale",
+  "name": "Shale",
+  "class": "sedimentary",
+  "subclass": "clastic (argillaceous)",
+  "formation": {
+    "process": "Compaction of clay and silt in low-energy settings",
+    "environment": "Deep marine basins, lakes, floodplains, lagoons"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Clay minerals (illite, kaolinite, smectite)", "percent_min": 40, "percent_max": 70 },
+      { "mineral": "Quartz", "percent_min": 15, "percent_max": 40 },
+      { "mineral": "Feldspar", "percent_min": 0, "percent_max": 10 }
+    ],
+    "accessory_minerals": ["Organic matter", "Pyrite", "Carbonate", "Mica"],
+    "chemistry_note": "Organic-rich shales are source rocks for hydrocarbons"
+  },
+  "texture": {
+    "description": "Fine-grained, fissile lamination",
+    "grain_size": "Clay to silt (<0.0625 mm)",
+    "fabric": "Thin laminated; strongly anisotropic",
+    "colour": "Grey, black, green, red"
+  },
+  "physical": {
+    "density": { "min": 2000, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 5, "max": 100, "unit": "MPa" },
+    "tensile_strength": { "min": 1, "max": 10, "unit": "MPa" },
+    "youngs_modulus": { "min": 2, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Slakes rapidly on wetting and drying; weathers to clay soil",
+    "discontinuities": "Closely spaced bedding fissility",
+    "engineering_uses": ["Brick and cement raw material", "Low-permeability barriers", "Caprock for reservoirs"],
+    "hazards": ["Slope instability and landslides", "Swelling (smectite) damaging structures", "Squeezing ground in tunnels", "Low slake durability"]
+  },
+  "occurrences": ["Burgess Shale, Canada", "Marcellus Shale, USA", "London Clay (mudstone), UK"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

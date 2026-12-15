@@ -1,0 +1,44 @@
+{
+  "id": "quartzite",
+  "name": "Quartzite",
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Recrystallisation and silica overgrowth of quartz sandstone",
+    "environment": "Orogenic belts and contact aureoles",
+    "protolith": "Quartz-rich sandstone",
+    "metamorphic_grade": "Low to high"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 90, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Muscovite", "Hematite", "Feldspar", "Zircon"]
+  },
+  "texture": {
+    "description": "Interlocking granoblastic quartz; breaks through grains",
+    "grain_size": "Fine to medium",
+    "fabric": "Massive, relict bedding may remain",
+    "colour": "White, grey, pink, red"
+  },
+  "physical": {
+    "density": { "min": 2600, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 0.1, "max": 1, "unit": "%" },
+    "mohs_hardness": { "min": 7, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 150, "max": 400, "unit": "MPa" },
+    "tensile_strength": { "min": 10, "max": 30, "unit": "MPa" },
+    "youngs_modulus": { "min": 50, "max": 100, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.25, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Highly resistant; forms ridges",
+    "discontinuities": "Widely spaced, tight joints; relict bedding",
+    "engineering_uses": ["Aggregate and railway ballast", "Armourstone", "Silica source", "Foundations"],
+    "hazards": ["Extreme tool wear in drilling and TBM tunnelling", "Silicosis risk from dust"]
+  },
+  "occurrences": ["Witwatersrand, South Africa", "Baraboo Range, Wisconsin, USA", "Scottish Highlands"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

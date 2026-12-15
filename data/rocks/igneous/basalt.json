@@ -1,0 +1,45 @@
+{
+  "id": "basalt",
+  "name": "Basalt",
+  "class": "igneous",
+  "subclass": "volcanic (mafic)",
+  "formation": {
+    "process": "Rapid cooling of mafic lava at or near the surface",
+    "environment": "Oceanic crust, flood basalt provinces, volcanic arcs, rifts"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Plagioclase (labradorite)", "percent_min": 40, "percent_max": 60 },
+      { "mineral": "Clinopyroxene (augite)", "percent_min": 20, "percent_max": 40 },
+      { "mineral": "Olivine", "percent_min": 0, "percent_max": 20 }
+    ],
+    "accessory_minerals": ["Magnetite", "Ilmenite", "Volcanic glass"],
+    "chemistry_note": "SiO2 typically 45-52 wt%"
+  },
+  "texture": {
+    "description": "Aphanitic, sometimes vesicular, amygdaloidal or porphyritic",
+    "grain_size": "Fine (<1 mm)",
+    "fabric": "Massive; columnar jointing common",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": { "min": 2800, "max": 3000, "unit": "kg/m3", "note": "Lower for vesicular basalt" },
+    "porosity": { "min": 0.1, "max": 1, "unit": "%", "note": "Vesicular varieties can exceed 20%" },
+    "mohs_hardness": { "min": 6, "max": 6.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 100, "max": 300, "unit": "MPa" },
+    "tensile_strength": { "min": 10, "max": 30, "unit": "MPa" },
+    "youngs_modulus": { "min": 50, "max": 100, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Alters to smectite clays and laterite in tropical climates",
+    "discontinuities": "Columnar joints, flow contacts, rubbly flow tops, lava tubes",
+    "engineering_uses": ["Road base and aggregate", "Railway ballast", "Dam foundations", "Basalt fibre"],
+    "hazards": ["Voids and lava tubes", "Weak interflow zones and paleosols", "Alkali-silica reactivity with glassy varieties"]
+  },
+  "occurrences": ["Deccan Traps, India", "Columbia River Basalt, USA", "Iceland", "Hawaii"],
+  "references": ["Goodman, R.E. (1989) Introduction to Rock Mechanics", "Verify values against local test data"]
+}

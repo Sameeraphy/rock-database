@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Rock record",
+  "type": "object",
+  "required": ["id", "name", "class", "formation", "composition", "texture", "physical", "mechanical", "geotechnical", "references"],
+  "additionalProperties": false,
+  "$defs": {
+    "range": {
+      "type": "object",
+      "required": ["min", "max", "unit"],
+      "additionalProperties": false,
+      "properties": {
+        "min": { "type": "number" },
+        "max": { "type": "number" },
+        "unit": { "type": "string" },
+        "note": { "type": "string" }
+      }
+    }
+  },
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "class": { "enum": ["igneous", "sedimentary", "metamorphic"] },
+    "subclass": { "type": "string", "description": "e.g. plutonic, volcanic, clastic, carbonate, foliated" },
+    "formation": {
+      "type": "object",
+      "required": ["process", "environment"],
+      "additionalProperties": false,
+      "properties": {
+        "process": { "type": "string" },
+        "environment": { "type": "string" },
+        "protolith": { "type": "string" },
+        "metamorphic_grade": { "type": "string" }
+      }
+    },
+    "composition": {
+      "type": "object",
+      "required": ["major_minerals"],
+      "additionalProperties": false,
+      "properties": {
+        "major_minerals": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["mineral"],
+            "additionalProperties": false,
+            "properties": {
+              "mineral": { "type": "string" },
+              "percent_min": { "type": "number", "minimum": 0, "maximum": 100 },
+              "percent_max": { "type": "number", "minimum": 0, "maximum": 100 }
+            }
+          }
+        },
+        "accessory_minerals": { "type": "array", "items": { "type": "string" } },
+        "chemistry_note": { "type": "string" }
+      }
+    },
+    "texture": {
+      "type": "object",
+      "required": ["description"],
+      "additionalProperties": false,
+      "properties": {
+        "description": { "type": "string" },
+        "grain_size": { "type": "string" },
+        "fabric": { "type": "string" },
+        "colour": { "type": "string" }
+      }
+    },
+    "physical": {
+      "type": "object",
+      "required": ["density", "porosity"],
+      "additionalProperties": false,
+      "properties": {
+        "density": { "$ref": "#/$defs/range" },
+        "porosity": { "$ref": "#/$defs/range" },
+        "water_absorption": { "$ref": "#/$defs/range" },
+        "mohs_hardness": { "$ref": "#/$defs/range" }
+      }
+    },
+    "mechanical": {
+      "type": "object",
+      "required": ["ucs", "tensile_strength", "youngs_modulus", "poissons_ratio"],
+      "additionalProperties": false,
+      "properties": {
+        "ucs": { "$ref": "#/$defs/range" },
+        "tensile_strength": { "$ref": "#/$defs/range" },
+        "youngs_modulus": { "$ref": "#/$defs/range" },
+        "poissons_ratio": { "$ref": "#/$defs/range" },
+        "friction_angle_intact": { "$ref": "#/$defs/range" }
+      }
+    },
+    "geotechnical": {
+      "type": "object",
+      "required": ["isrm_strength_class", "engineering_uses", "hazards"],
+      "additionalProperties": false,
+      "properties": {
+        "isrm_strength_class": { "type": "string", "description": "ISRM (1978/2007) strength grade range, R0-R6" },
+        "weathering_behaviour": { "type": "string" },
+        "discontinuities": { "type": "string" },
+        "engineering_uses": { "type": "array", "items": { "type": "string" } },
+        "hazards": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "occurrences": { "type": "array", "items": { "type": "string" } },
+    "references": { "type": "array", "minItems": 1, "items": { "type": "string" } }
+  }
+}
