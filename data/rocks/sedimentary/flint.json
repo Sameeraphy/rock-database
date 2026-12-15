@@ -1,0 +1,44 @@
+{
+  "id": "flint",
+  "name": "Flint",
+  "class": "sedimentary",
+  "subclass": "siliceous",
+  "formation": {
+    "process": "Replacement and silica precipitation within chalk and limestone, around burrows and sponge spicule concentrations",
+    "environment": "Nodules and bands within Cretaceous chalk shelf deposits"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Microcrystalline quartz", "percent_min": 85, "percent_max": 100 },
+      { "mineral": "Chalcedony / opal-CT", "percent_min": 0, "percent_max": 15 }
+    ],
+    "accessory_minerals": ["Calcite", "Iron oxides", "Organic matter"],
+    "chemistry_note": "SiO2 > 95%; a dark nodular variety of chert"
+  },
+  "texture": {
+    "description": "Dense, glassy-to-waxy nodules with conchoidal fracture and white cortex",
+    "grain_size": "Cryptocrystalline",
+    "fabric": "Nodular or tabular bands within chalk",
+    "colour": "Black, dark grey, brown with white cortex"
+  },
+  "physical": {
+    "density": { "min": 2500, "max": 2680, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 5, "unit": "%" },
+    "mohs_hardness": { "min": 6.5, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 150, "max": 400, "unit": "MPa", "note": "Limited test data due to small nodule size; estimated" },
+    "tensile_strength": { "min": 10, "max": 30, "unit": "MPa" },
+    "youngs_modulus": { "min": 40, "max": 90, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.25, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Extremely durable; accumulates as residual lag deposits (clay-with-flints)",
+    "discontinuities": "Internal micro-fractures; nodules separated by chalk",
+    "engineering_uses": ["Building facing (knapped flint)", "Aggregate (as gravel)", "Prehistoric tools", "Grinding media"],
+    "hazards": ["Alkali-silica reaction potential", "Very abrasive: wear on tunnelling and drilling tools", "Sharp fragments; silica dust"]
+  },
+  "occurrences": ["Chalk of southern England", "Paris Basin", "Denmark", "Rugen, Germany"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

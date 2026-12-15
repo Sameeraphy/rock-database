@@ -1,0 +1,107 @@
+{
+  "id": "trachyte",
+  "name": "Trachyte",
+  "class": "igneous",
+  "subclass": "volcanic (alkaline)",
+  "formation": {
+    "process": "Eruption of alkali-rich intermediate lava",
+    "environment": "Continental rifts, ocean islands"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Alkali feldspar (sanidine)",
+        "percent_min": 60,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Biotite/pyroxene/amphibole",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Apatite",
+      "Titanite"
+    ],
+    "chemistry_note": "SiO2 ~57-69 wt%; quartz <5%"
+  },
+  "texture": {
+    "description": "Trachytic: aligned feldspar laths; rough fracture surface",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Trachytic flow fabric",
+    "colour": "Light grey, pink, cream"
+  },
+  "physical": {
+    "density": {
+      "min": 2300,
+      "max": 2700,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 2,
+      "max": 15,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 40,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Variable; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 4,
+      "max": 15,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 15,
+      "max": 55,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Moderately weathering-resistant; rough surface",
+    "discontinuities": "Cooling joints",
+    "engineering_uses": [
+      "Building stone",
+      "Aggregate",
+      "Paving"
+    ],
+    "hazards": [
+      "Weathered zones weak",
+      "Variable porosity"
+    ]
+  },
+  "occurrences": [
+    "Drachenfels, Germany",
+    "Auvergne, France",
+    "Kenya Rift"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

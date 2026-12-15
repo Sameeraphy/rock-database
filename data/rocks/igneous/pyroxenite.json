@@ -1,0 +1,107 @@
+{
+  "id": "pyroxenite",
+  "name": "Pyroxenite",
+  "class": "igneous",
+  "subclass": "plutonic (ultramafic)",
+  "formation": {
+    "process": "Accumulation of pyroxene from ultramafic/mafic magma",
+    "environment": "Layered intrusions, ophiolites, mantle sections"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Orthopyroxene",
+        "percent_min": 0,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 0,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 0,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Chromite",
+      "Magnetite",
+      "Hornblende",
+      "Plagioclase"
+    ],
+    "chemistry_note": "SiO2 ~45-52 wt%; Mg- and Fe-rich"
+  },
+  "texture": {
+    "description": "Phaneritic, cumulate",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive to layered",
+    "colour": "Dark green to black"
+  },
+  "physical": {
+    "density": {
+      "min": 3100,
+      "max": 3400,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 120,
+      "max": 300,
+      "unit": "MPa",
+      "note": "Wide ranges; limited test data."
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 22,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 70,
+      "max": 140,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Alters to amphibole, serpentine and talc",
+    "discontinuities": "Layering and joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Ore host (PGE, Cr, V)"
+    ],
+    "hazards": [
+      "Altered talc/serpentine zones weak",
+      "Sulphide-bearing acid drainage"
+    ]
+  },
+  "occurrences": [
+    "Bushveld Complex, South Africa",
+    "Stillwater Complex, USA",
+    "Ural-Alaskan complexes"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

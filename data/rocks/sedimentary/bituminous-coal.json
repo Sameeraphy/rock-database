@@ -1,0 +1,46 @@
+{
+  "id": "bituminous-coal",
+  "name": "Bituminous coal",
+  "aliases": ["Soft coal", "Black coal (part)"],
+  "class": "sedimentary",
+  "subclass": "organic (coal)",
+  "formation": {
+    "process": "Burial and moderate heating of peat/lignite (coalification) to medium-high rank",
+    "environment": "Ancient swamps and mires, e.g. Carboniferous coal measures"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Vitrinite macerals", "percent_min": 40, "percent_max": 85 },
+      { "mineral": "Inertinite macerals", "percent_min": 5, "percent_max": 40 },
+      { "mineral": "Liptinite macerals", "percent_min": 2, "percent_max": 20 }
+    ],
+    "accessory_minerals": ["Clay minerals", "Pyrite", "Calcite", "Quartz", "Siderite"],
+    "chemistry_note": "Organic macerals listed as 'mineral' entries; about 75-90% carbon (daf), volatile matter ~15-40%"
+  },
+  "texture": {
+    "description": "Banded black coal with bright and dull layers; well-developed cleat",
+    "grain_size": "Not applicable (organic)",
+    "fabric": "Banded (clarain, vitrain, durain), cleated",
+    "colour": "Black, shiny to dull"
+  },
+  "physical": {
+    "density": { "min": 1200, "max": 1500, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 15, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 5, "max": 50, "unit": "MPa", "note": "Strongly dependent on cleat, rank and lithotype; in-situ strength lower" },
+    "tensile_strength": { "min": 0.3, "max": 4, "unit": "MPa" },
+    "youngs_modulus": { "min": 1, "max": 6, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.25, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Oxidises and degrades on exposure; weak, friable",
+    "discontinuities": "Face and butt cleats, bedding, slickensided partings",
+    "engineering_uses": ["Thermal power", "Coking coal for steel", "Coal-bed methane reservoir"],
+    "hazards": ["Methane (firedamp) and coal dust explosion", "Spontaneous combustion", "Outbursts and rib spall", "Roof falls in coal measures", "Acid mine drainage", "Subsidence over workings"]
+  },
+  "occurrences": ["Appalachians, USA", "Bowen Basin, Australia", "Ruhr, Germany", "South Wales and Yorkshire, UK", "Shanxi, China"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

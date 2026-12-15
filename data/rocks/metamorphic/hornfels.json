@@ -1,0 +1,112 @@
+{
+  "id": "hornfels",
+  "name": "Hornfels",
+  "class": "metamorphic",
+  "subclass": "contact",
+  "formation": {
+    "process": "Contact metamorphism by heat from intrusions causing recrystallisation without deformation",
+    "environment": "Contact aureoles around plutons and dykes",
+    "protolith": "Mudstone, shale, basalt, sandstone",
+    "metamorphic_grade": "Low to high temperature, low pressure"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 10,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Andalusite / cordierite / pyroxene",
+        "percent_min": 5,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Feldspar",
+      "Muscovite",
+      "Magnetite",
+      "Sillimanite"
+    ]
+  },
+  "texture": {
+    "description": "Fine, dense, tough granoblastic rock; may preserve bedding relics and contain spotty porphyroblasts",
+    "grain_size": "Fine",
+    "fabric": "Granoblastic, massive, non-foliated",
+    "colour": "Dark grey, black, brown, greenish"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 150,
+      "max": 400,
+      "unit": "MPa",
+      "note": "Wide range owing to varied protoliths."
+    },
+    "tensile_strength": {
+      "min": 10,
+      "max": 30,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 50,
+      "max": 120,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Very resistant to weathering",
+    "discontinuities": "Blocky joints, often cooling or contact-related fractures; sharp-edged fragments",
+    "engineering_uses": [
+      "Aggregate",
+      "Railway ballast",
+      "Road surfacing",
+      "Foundations"
+    ],
+    "hazards": [
+      "Brittle, high-strength rock with rockburst potential at depth",
+      "Very abrasive",
+      "Potential sulfide minerals (pyrrhotite) in some aureoles"
+    ]
+  },
+  "occurrences": [
+    "Scottish Highlands",
+    "Skiddaw aureole, England",
+    "Sierra Nevada",
+    "Oslo Graben"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "serpentinite",
+  "name": "Serpentinite",
+  "aliases": [
+    "Serpentine rock"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Hydration (serpentinisation) of ultramafic rock, often with later shearing",
+    "environment": "Mid-ocean ridges, ophiolites, subduction zones",
+    "protolith": "Peridotite, dunite, pyroxenite",
+    "metamorphic_grade": "Low to medium"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Serpentine (antigorite / lizardite / chrysotile)",
+        "percent_min": 70,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Magnetite",
+        "percent_min": 1,
+        "percent_max": 10
+      },
+      {
+        "mineral": "Brucite / chlorite / talc",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Chromite",
+      "Magnesite",
+      "Olivine relics",
+      "Pyroxene relics"
+    ]
+  },
+  "texture": {
+    "description": "Dense, waxy, green rock often cut by slickensided shear surfaces and veins of fibrous serpentine",
+    "grain_size": "Very fine to fine",
+    "fabric": "Massive to sheared, scaly",
+    "colour": "Green, dark green, black, mottled"
+  },
+  "physical": {
+    "density": {
+      "min": 2400,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 4,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2.5,
+      "max": 4,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 20,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Intact strength varies with serpentine mineral type and shearing; wide ranges used."
+    },
+    "tensile_strength": {
+      "min": 2,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 20,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Weathers to red-brown lateritic or nickel-rich soil; shear surfaces slake and degrade",
+    "discontinuities": "Pervasive polished, slickensided shears with low friction; unpredictable block sizes",
+    "engineering_uses": [
+      "Ornamental stone",
+      "Refractory and ore host (Ni, Cr, Mg)",
+      "Carbon mineralisation research"
+    ],
+    "hazards": [
+      "Asbestiform chrysotile and amphiboles: dust and respiratory hazard",
+      "Slope instability on slickensided shear surfaces",
+      "Swelling and squeezing in tunnels in sheared zones",
+      "Naturally occurring hydrogen/methane possible",
+      "Metal-rich (Ni, Cr) leachates"
+    ]
+  },
+  "occurrences": [
+    "California Coast Ranges",
+    "Oman ophiolite",
+    "Alps",
+    "Cyprus Troodos"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "welded-tuff",
+  "name": "Welded tuff",
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic)",
+  "formation": {
+    "process": "Hot pyroclastic material compacted and fused by heat and load",
+    "environment": "Ignimbrite sheets, calderas"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Compacted glass shards",
+        "percent_min": 30,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Crystals",
+        "percent_min": 5,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Pumice (flattened, fiamme)",
+        "percent_min": 5,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Zircon"
+    ],
+    "chemistry_note": "Rhyolitic to dacitic"
+  },
+  "texture": {
+    "description": "Eutaxitic; flattened pumice fiamme",
+    "grain_size": "Ash to lapilli",
+    "fabric": "Eutaxitic foliation",
+    "colour": "Pink, grey, brown"
+  },
+  "physical": {
+    "density": {
+      "min": 1700,
+      "max": 2500,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 5,
+      "max": 40,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 4,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 150,
+      "unit": "MPa",
+      "note": "Properties vary with degree of welding; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 12,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 3,
+      "max": 35,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Moderately resistant; devitrifies",
+    "discontinuities": "Cooling joints; columnar jointing",
+    "engineering_uses": [
+      "Building stone",
+      "Aggregate",
+      "Tunnelling host"
+    ],
+    "hazards": [
+      "Variable welding",
+      "Porosity differences",
+      "Slope instability along joints"
+    ]
+  },
+  "occurrences": [
+    "Yucca Mountain, USA",
+    "Bishop Tuff, USA",
+    "Taupo, NZ"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "scoria",
+  "name": "Scoria",
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic, vesicular)",
+  "formation": {
+    "process": "Eruption of gas-rich basaltic to andesitic magma",
+    "environment": "Cinder cones and lava fields"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Volcanic glass",
+        "percent_min": 30,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Pyroxene/olivine",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Hematite"
+    ],
+    "chemistry_note": "Basaltic to andesitic; vesicular"
+  },
+  "texture": {
+    "description": "Vesicular, glassy to microcrystalline",
+    "grain_size": "Fine, vesicles 1-50 mm",
+    "fabric": "Massive, vesicular",
+    "colour": "Red, brown, black"
+  },
+  "physical": {
+    "density": {
+      "min": 500,
+      "max": 1600,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 20,
+      "max": 70,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 4,
+      "max": 5.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 1,
+      "max": 25,
+      "unit": "MPa",
+      "note": "Extremely variable; values indicative only."
+    },
+    "tensile_strength": {
+      "min": 0.1,
+      "max": 3,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 1,
+      "max": 15,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R2",
+    "weathering_behaviour": "Oxidation and clay formation; friable",
+    "discontinuities": "Poorly jointed; unconsolidated deposits",
+    "engineering_uses": [
+      "Lightweight aggregate",
+      "Landscaping",
+      "Road base",
+      "Filtration"
+    ],
+    "hazards": [
+      "Variable strength and collapsibility",
+      "Fragile under loading"
+    ]
+  },
+  "occurrences": [
+    "Hawaii",
+    "Iceland",
+    "Etna, Italy"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

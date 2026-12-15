@@ -1,0 +1,117 @@
+{
+  "id": "syenite",
+  "name": "Syenite",
+  "class": "igneous",
+  "subclass": "plutonic (alkaline)",
+  "formation": {
+    "process": "Crystallisation of silica-poor, alkali-rich magma",
+    "environment": "Continental rifts, post-orogenic intrusions"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 60,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 0,
+        "percent_max": 35
+      },
+      {
+        "mineral": "Hornblende",
+        "percent_min": 0,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 0,
+        "percent_max": 15
+      },
+      {
+        "mineral": "Pyroxene",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Titanite",
+      "Apatite",
+      "Zircon",
+      "Magnetite"
+    ],
+    "chemistry_note": "SiO2 ~55-65 wt%; quartz <5%"
+  },
+  "texture": {
+    "description": "Phaneritic, equigranular to porphyritic",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive; trachytoid in places",
+    "colour": "Pink, grey, red-brown"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 250,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Feldspar alters to clay; generally resistant",
+    "discontinuities": "Blocky joints",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Radon/thorium in some bodies",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Larvik, Norway (larvikite)",
+    "Odenwald, Germany",
+    "Ontario, Canada"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

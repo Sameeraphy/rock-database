@@ -1,0 +1,44 @@
+{
+  "id": "rock-salt",
+  "name": "Rock salt",
+  "aliases": ["Halite rock"],
+  "class": "sedimentary",
+  "subclass": "evaporite",
+  "formation": {
+    "process": "Evaporation of seawater or brine to halite saturation, with burial and recrystallisation",
+    "environment": "Restricted marine basins, salt lakes, sabkhas"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Halite (NaCl)", "percent_min": 90, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Anhydrite", "Gypsum", "Sylvite", "Carnallite", "Clay", "Dolomite"],
+    "chemistry_note": "Very soluble in water (about 360 g/L)"
+  },
+  "texture": {
+    "description": "Interlocking cubic crystals; coarsely crystalline, may be banded with anhydrite",
+    "grain_size": "mm to cm",
+    "fabric": "Massive, banded, often deformed in diapirs",
+    "colour": "Colourless, white, grey, pink, orange"
+  },
+  "physical": {
+    "density": { "min": 2100, "max": 2200, "unit": "kg/m3" },
+    "porosity": { "min": 0.1, "max": 3, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 2.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 40, "unit": "MPa", "note": "Time and temperature dependent; creep controls long-term behaviour" },
+    "tensile_strength": { "min": 0.5, "max": 3, "unit": "MPa" },
+    "youngs_modulus": { "min": 15, "max": 35, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Rapidly dissolves in groundwater; no stable surface exposures in humid climates",
+    "discontinuities": "Few; impermeable intact, may contain clay seams and anhydrite bands",
+    "engineering_uses": ["Salt production", "Storage caverns (hydrocarbons, hydrogen, compressed air)", "Radioactive waste repositories", "De-icing salt"],
+    "hazards": ["Creep and closure of openings", "Dissolution and sinkholes", "Gas outbursts and brine inflow", "Mine flooding and collapse", "Corrosion of metals"]
+  },
+  "occurrences": ["Zechstein, Germany/North Sea", "Louann Salt, Gulf of Mexico", "Khewra, Pakistan", "Cheshire basin, UK"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

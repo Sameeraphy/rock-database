@@ -1,0 +1,45 @@
+{
+  "id": "diatomite",
+  "name": "Diatomite",
+  "aliases": ["Diatomaceous earth", "Kieselguhr"],
+  "class": "sedimentary",
+  "subclass": "siliceous",
+  "formation": {
+    "process": "Accumulation of diatom frustules (opaline silica) with minimal lithification",
+    "environment": "Lakes, marine upwelling zones, shallow basins with volcanic silica supply"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Opal-A (diatom frustules)", "percent_min": 60, "percent_max": 95 },
+      { "mineral": "Clay minerals", "percent_min": 2, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Quartz", "Calcite", "Feldspar", "Organic matter", "Iron oxides"],
+    "chemistry_note": "SiO2 usually >80% on a dry basis; amorphous silica"
+  },
+  "texture": {
+    "description": "Very light, fine, chalk-like, porous, friable siliceous rock",
+    "grain_size": "Diatom frustules 10-200 microns",
+    "fabric": "Massive to thinly laminated",
+    "colour": "White, cream, pale grey, yellow"
+  },
+  "physical": {
+    "density": { "min": 400, "max": 1400, "unit": "kg/m3", "note": "Dry bulk density" },
+    "porosity": { "min": 35, "max": 85, "unit": "%" },
+    "mohs_hardness": { "min": 1, "max": 1.5, "unit": "Mohs", "note": "Intact rock very soft but abrasive grains" }
+  },
+  "mechanical": {
+    "ucs": { "min": 0.3, "max": 15, "unit": "MPa", "note": "Uncertain; very low strength and strongly water dependent" },
+    "tensile_strength": { "min": 0.05, "max": 2, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.05, "max": 5, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R2",
+    "weathering_behaviour": "Friable and easily eroded; compressible; softens when saturated",
+    "discontinuities": "Few; laminations and weathering cracks",
+    "engineering_uses": ["Filter aid and filler", "Absorbent and insulation", "Mild abrasive", "Pozzolanic cement additive"],
+    "hazards": ["Crystalline silica dust (cristobalite in calcined products)", "High compressibility and low bearing capacity", "Slope instability when wet", "Very high porosity and water retention"]
+  },
+  "occurrences": ["Lompoc, California, USA", "Nevada and Oregon, USA", "Lüneburg Heath, Germany", "Mt Bogong area, Victoria", "Tunisia and Algeria"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

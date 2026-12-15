@@ -1,0 +1,47 @@
+{
+  "id": "greywacke",
+  "name": "Greywacke",
+  "aliases": ["Graywacke", "Lithic wacke"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Rapid deposition by turbidity currents of immature sand with abundant clay-rich matrix, followed by compaction and low-grade diagenesis",
+    "environment": "Deep marine trenches, submarine fans, continental slopes at active margins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 20, "percent_max": 60 },
+      { "mineral": "Feldspar (mainly plagioclase)", "percent_min": 5, "percent_max": 25 },
+      { "mineral": "Lithic fragments (volcanic, argillite, chert)", "percent_min": 10, "percent_max": 40 },
+      { "mineral": "Fine matrix (clay, chlorite, sericite)", "percent_min": 15, "percent_max": 40 }
+    ],
+    "accessory_minerals": ["Calcite", "Pyrite", "Epidote", "Zircon"],
+    "chemistry_note": "Matrix >15%; Na2O-rich relative to quartz arenites"
+  },
+  "texture": {
+    "description": "Dark, hard, poorly sorted sandstone with angular grains in abundant matrix",
+    "grain_size": "Fine sand to granule in mud matrix",
+    "fabric": "Graded bedding, turbidite sequences (Bouma)",
+    "colour": "Dark grey, greenish grey"
+  },
+  "physical": {
+    "density": { "min": 2550, "max": 2800, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 8, "unit": "%" },
+    "mohs_hardness": { "min": 5, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 60, "max": 250, "unit": "MPa" },
+    "tensile_strength": { "min": 5, "max": 20, "unit": "MPa" },
+    "youngs_modulus": { "min": 20, "max": 70, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Generally durable; interbedded argillite weathers faster",
+    "discontinuities": "Closely to moderately spaced joints, bedding, often tectonically folded and sheared",
+    "engineering_uses": ["Aggregate and railway ballast", "Roadstone", "Foundations", "Armourstone"],
+    "hazards": ["Tectonic fracturing and shear zones", "Weak argillite interbeds", "Bedding-controlled slope failures"]
+  },
+  "occurrences": ["Torlesse Group, New Zealand", "Southern Uplands, Scotland", "Franciscan Complex, California", "Kaimai/Waipapa terranes, NZ"],
+  "references": ["Pettijohn, Potter & Siever (1987) Sand and Sandstone", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "laterite",
+  "name": "Laterite",
+  "aliases": ["Ferricrete (iron-rich crust)", "Plinthite (soft form)", "Duricrust"],
+  "class": "sedimentary",
+  "subclass": "residual weathering product",
+  "formation": {
+    "process": "Intense chemical weathering and leaching of silica and bases, concentrating iron and aluminium oxides in the profile",
+    "environment": "Humid tropical and subtropical climates with alternating wet/dry seasons"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Goethite", "percent_min": 10, "percent_max": 60 },
+      { "mineral": "Hematite", "percent_min": 0, "percent_max": 40 },
+      { "mineral": "Kaolinite", "percent_min": 5, "percent_max": 50 },
+      { "mineral": "Gibbsite", "percent_min": 0, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Quartz", "Titanium oxides", "Manganese oxides"],
+    "chemistry_note": "Fe- and Al-oxide enriched; hardens irreversibly on drying (plinthite to hardened laterite)"
+  },
+  "texture": {
+    "description": "Vesicular to nodular, pisolitic, cemented crust; soft when freshly exposed, hardens on drying",
+    "grain_size": "Fine, with nodules to gravel size",
+    "fabric": "Massive, pisolitic or vermiform; mottled",
+    "colour": "Red, brown, yellow, orange"
+  },
+  "physical": {
+    "density": { "min": 1500, "max": 2900, "unit": "kg/m3" },
+    "porosity": { "min": 10, "max": 50, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 6, "unit": "Mohs", "note": "Soft plinthite to hard cemented crust" }
+  },
+  "mechanical": {
+    "ucs": { "min": 1, "max": 50, "unit": "MPa", "note": "Uncertain; highly variable between soft and indurated laterite" },
+    "tensile_strength": { "min": 0.1, "max": 5, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.1, "max": 20, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Hardens irreversibly with wetting-drying cycles; resistant duricrust caps, softer mottled zones beneath",
+    "discontinuities": "Irregular, vesicular voids, desiccation cracks, poorly defined",
+    "engineering_uses": ["Road base and sub-base", "Building blocks (cut when soft)", "Fill", "Nickel/iron/aluminium ore (lateritic deposits)"],
+    "hazards": ["Strong variability in strength and thickness", "Soft zones beneath hard crust", "Erosion and gullying when crust breached", "Collapse of weak mottled layers"]
+  },
+  "occurrences": ["Kerala and Deccan, India", "West Africa", "Brazil (Amazon basin)", "New Caledonia (nickel laterite)", "Western Australia"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

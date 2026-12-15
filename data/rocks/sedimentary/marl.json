@@ -1,0 +1,45 @@
+{
+  "id": "marl",
+  "name": "Marl",
+  "aliases": ["Marlstone", "Calcareous mudstone"],
+  "class": "sedimentary",
+  "subclass": "carbonate-clay mixed",
+  "formation": {
+    "process": "Deposition of mixed carbonate mud and clay, with partial lithification",
+    "environment": "Lakes, shallow marine shelves, lagoons, hemipelagic basins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite", "percent_min": 35, "percent_max": 65 },
+      { "mineral": "Clay minerals", "percent_min": 35, "percent_max": 65 }
+    ],
+    "accessory_minerals": ["Quartz", "Pyrite", "Dolomite", "Organic matter"],
+    "chemistry_note": "Roughly 35-65% CaCO3; grades to limestone and mudstone"
+  },
+  "texture": {
+    "description": "Fine-grained, earthy rock; massive or laminated, may be soft",
+    "grain_size": "Clay to silt/micrite",
+    "fabric": "Massive to thinly bedded, rhythmic alternations with limestone",
+    "colour": "Grey, blue-grey, olive, cream"
+  },
+  "physical": {
+    "density": { "min": 1900, "max": 2650, "unit": "kg/m3" },
+    "porosity": { "min": 3, "max": 40, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 2, "max": 80, "unit": "MPa", "note": "Wide range; grades from stiff clay to limestone" },
+    "tensile_strength": { "min": 0.3, "max": 8, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.5, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R4",
+    "weathering_behaviour": "Slakes and weathers rapidly to stiff clay; frost susceptible",
+    "discontinuities": "Bedding, closely spaced joints; fissured weathered zone",
+    "engineering_uses": ["Cement raw material", "Brick and tile clay", "Agricultural lime", "Fill (with care)"],
+    "hazards": ["Slaking", "Swelling in clay-rich beds", "Slope instability", "Strength loss on wetting", "Frost damage"]
+  },
+  "occurrences": ["Lias marls, UK", "Blue Lias, Dorset", "Mergel, Germany", "Marnes Bleues, France"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

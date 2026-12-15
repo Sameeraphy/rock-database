@@ -1,0 +1,114 @@
+{
+  "id": "migmatite",
+  "name": "Migmatite",
+  "aliases": [
+    "Mixed rock"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Partial melting (anatexis) at very high grade creating mixed metamorphic and granitic leucosome",
+    "environment": "Deep orogenic crust, shield cores",
+    "protolith": "Pelite, gneiss, granitoid",
+    "metamorphic_grade": "High (upper amphibolite to granulite)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Feldspar",
+        "percent_min": 30,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Biotite / hornblende",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Cordierite",
+      "Sillimanite",
+      "Muscovite"
+    ]
+  },
+  "texture": {
+    "description": "Banded or folded rock with granitic leucosomes alternating with dark melanosome/restite",
+    "grain_size": "Medium to coarse",
+    "fabric": "Banded, folded, stromatic or diatexitic",
+    "colour": "Light and dark banded"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 220,
+      "unit": "MPa",
+      "note": "Highly heterogeneous; ranges wide. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 4,
+      "max": 18,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 25,
+      "max": 75,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Uneven weathering; mica-rich melanosome weakens first",
+    "discontinuities": "Composition banding and folds, irregular leucosome contacts; weak melanosome layers",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Strong heterogeneity and anisotropy",
+      "Foliation/banding-controlled slope failure",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Finland",
+    "Scandinavia",
+    "Himalaya",
+    "Black Forest, Germany"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

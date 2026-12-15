@@ -1,0 +1,45 @@
+{
+  "id": "siliceous-sinter",
+  "name": "Siliceous sinter",
+  "aliases": ["Geyserite", "Sinter"],
+  "class": "sedimentary",
+  "subclass": "siliceous",
+  "formation": {
+    "process": "Precipitation of opaline silica from cooling silica-saturated geothermal waters, often assisted by microbes",
+    "environment": "Hot springs, geysers, geothermal outflow aprons"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Opal-A / opal-CT", "percent_min": 80, "percent_max": 100 },
+      { "mineral": "Microcrystalline quartz", "percent_min": 0, "percent_max": 20 }
+    ],
+    "accessory_minerals": ["Iron oxides", "Clay", "Sulphur", "Plant and microbial debris"],
+    "chemistry_note": "Amorphous silica with minor water content; ages to quartz over time"
+  },
+  "texture": {
+    "description": "Finely laminated, botryoidal or porous siliceous crust; plant and microbial moulds",
+    "grain_size": "Amorphous to cryptocrystalline",
+    "fabric": "Laminated, columnar, spicular",
+    "colour": "White, grey, cream, pink, yellow"
+  },
+  "physical": {
+    "density": { "min": 1500, "max": 2300, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 50, "unit": "%" },
+    "mohs_hardness": { "min": 5, "max": 6.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 5, "max": 100, "unit": "MPa", "note": "Uncertain; limited test data and very variable with porosity" },
+    "tensile_strength": { "min": 0.5, "max": 10, "unit": "MPa" },
+    "youngs_modulus": { "min": 1, "max": 40, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Chemically stable but brittle and friable when porous; prone to mechanical breakdown",
+    "discontinuities": "Laminar fabric and desiccation cracks; thin, discontinuous deposits",
+    "engineering_uses": ["Geothermal field construction material (limited)", "Gold-silver exploration guide", "Decorative stone (limited)"],
+    "hazards": ["Thin crust over hot ground, scalding water and steam", "Hydrothermal explosions", "Hydrogen sulphide and CO2 gas", "Unstable ground in geothermal areas"]
+  },
+  "occurrences": ["Yellowstone, Wyoming, USA", "Taupo Volcanic Zone, New Zealand", "Iceland", "El Tatio, Chile", "Rhynie, Scotland (fossil)"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

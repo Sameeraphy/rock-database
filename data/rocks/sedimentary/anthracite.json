@@ -1,0 +1,45 @@
+{
+  "id": "anthracite",
+  "name": "Anthracite",
+  "aliases": ["Hard coal", "Stone coal"],
+  "class": "sedimentary",
+  "subclass": "organic (coal)",
+  "formation": {
+    "process": "High-rank coalification by deep burial and heating or tectonic stress of bituminous coal",
+    "environment": "Folded orogenic coal basins; derived from Carboniferous and later swamps"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Vitrinite macerals (high reflectance)", "percent_min": 60, "percent_max": 95 },
+      { "mineral": "Inertinite macerals", "percent_min": 3, "percent_max": 35 }
+    ],
+    "accessory_minerals": ["Clay minerals", "Quartz", "Pyrite", "Calcite"],
+    "chemistry_note": "Organic macerals listed as 'mineral' entries; >92% carbon (daf), volatile matter <10%"
+  },
+  "texture": {
+    "description": "Hard, dense, lustrous coal with conchoidal fracture",
+    "grain_size": "Not applicable (organic)",
+    "fabric": "Massive to banded, intensely fractured in tectonised seams",
+    "colour": "Jet black, metallic lustre"
+  },
+  "physical": {
+    "density": { "min": 1300, "max": 1700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 10, "unit": "%" },
+    "mohs_hardness": { "min": 2.5, "max": 3.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 70, "unit": "MPa", "note": "Uncertain; fracture/cleat-dependent and often tectonically sheared" },
+    "tensile_strength": { "min": 0.5, "max": 5, "unit": "MPa" },
+    "youngs_modulus": { "min": 2, "max": 10, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R3",
+    "weathering_behaviour": "Stable and resistant to oxidation compared with lower rank coals",
+    "discontinuities": "Dense cleat and shear fractures; bedding",
+    "engineering_uses": ["Smokeless domestic and industrial fuel", "Metallurgical (sintering, carbon source)", "Filtration media"],
+    "hazards": ["Methane and CO2 outbursts (high gas content)", "Dust explosion", "Roof and rib instability in tectonised seams", "Subsidence", "Rockburst-like coal bumps in deep mining"]
+  },
+  "occurrences": ["Pennsylvania, USA", "South Wales, UK", "Donbas, Ukraine", "Vietnam (Quang Ninh)", "Shanxi, China"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "fault-gouge",
+  "name": "Fault Gouge",
+  "aliases": [
+    "Gouge"
+  ],
+  "class": "metamorphic",
+  "subclass": "fault rock",
+  "formation": {
+    "process": "Intense brittle shearing and grinding producing uncemented clay-rich, soil-like material",
+    "environment": "Cores of upper crustal faults",
+    "protolith": "Any rock; clay-rich where altered",
+    "metamorphic_grade": "Very low (non-metamorphic fault processes)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Clay minerals (illite, smectite, chlorite, kaolinite)",
+        "percent_min": 10,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Quartz / feldspar fragments",
+        "percent_min": 10,
+        "percent_max": 70
+      }
+    ],
+    "accessory_minerals": [
+      "Calcite",
+      "Graphite",
+      "Talc"
+    ]
+  },
+  "texture": {
+    "description": "Very weak, soil-like, uncemented to weakly cemented fine-grained fault material",
+    "grain_size": "Clay to silt, with occasional clasts",
+    "fabric": "Foliated or massive; shear fabric",
+    "colour": "Grey, brown, green, black"
+  },
+  "physical": {
+    "density": {
+      "min": 1700,
+      "max": 2400,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 10,
+      "max": 40,
+      "unit": "%"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 0.01,
+      "max": 5,
+      "unit": "MPa",
+      "note": "Behaves as soil; test as soil and use effective stress parameters. Ranges are very wide."
+    },
+    "tensile_strength": {
+      "min": 0,
+      "max": 0.5,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 0.01,
+      "max": 2,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.45,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0",
+    "weathering_behaviour": "Already weathered; erodes and swells readily when exposed",
+    "discontinuities": "Occupies fault cores with polished slickensided surfaces; very low friction",
+    "engineering_uses": [
+      "Not used as construction material; characterised for tunnelling and dam siting"
+    ],
+    "hazards": [
+      "Very weak, soil-like behaviour; tunnel collapse, squeezing",
+      "Swelling when smectite-rich",
+      "Low friction (residual ~5-25 degrees) and slope instability",
+      "Groundwater barrier or conduit effects",
+      "Seismic fault reactivation"
+    ]
+  },
+  "occurrences": [
+    "San Andreas Fault",
+    "Nojima Fault, Japan",
+    "Alpine Fault",
+    "Alps"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

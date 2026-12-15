@@ -1,0 +1,46 @@
+{
+  "id": "phosphorite",
+  "name": "Phosphorite",
+  "aliases": ["Phosphate rock", "Rock phosphate"],
+  "class": "sedimentary",
+  "subclass": "chemical/biochemical",
+  "formation": {
+    "process": "Authigenic precipitation of carbonate fluorapatite in sediments under upwelling-derived, nutrient-rich conditions, with reworking",
+    "environment": "Continental shelves with upwelling, outer shelf/slope, some guano-derived island deposits"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Carbonate fluorapatite (francolite)", "percent_min": 50, "percent_max": 90 },
+      { "mineral": "Calcite / dolomite", "percent_min": 0, "percent_max": 30 },
+      { "mineral": "Quartz / chert", "percent_min": 0, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Clay", "Glauconite", "Pyrite", "Organic matter"],
+    "chemistry_note": "Typically 18-34% P2O5; may contain U and rare earths"
+  },
+  "texture": {
+    "description": "Pelletal, nodular or laminated phosphatic rock with fine apatite grains",
+    "grain_size": "Fine to medium; pellets 0.1-2 mm",
+    "fabric": "Bedded, pelletal, nodular",
+    "colour": "Dark brown, black, grey, tan"
+  },
+  "physical": {
+    "density": { "min": 2300, "max": 3000, "unit": "kg/m3" },
+    "porosity": { "min": 2, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 4, "max": 5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 150, "unit": "MPa", "note": "Uncertain; range wide for loosely to well-cemented phosphorites" },
+    "tensile_strength": { "min": 1, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 50, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Variable; carbonate fraction dissolves, creating friable weathered zones",
+    "discontinuities": "Bedding, joints, karstified horizons",
+    "engineering_uses": ["Phosphate fertiliser and phosphoric acid feedstock", "Aggregate (limited)"],
+    "hazards": ["Radioactivity (uranium, radon)", "Fluoride and cadmium in dust and effluent", "Phosphogypsum waste storage", "Mine slope instability in weak overburden"]
+  },
+  "occurrences": ["Khouribga, Morocco", "Bone Valley, Florida", "Phosphoria Formation, USA", "Ruseifa, Jordan"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

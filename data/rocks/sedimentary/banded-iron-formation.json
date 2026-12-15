@@ -1,0 +1,46 @@
+{
+  "id": "banded-iron-formation",
+  "name": "Banded iron formation",
+  "aliases": ["BIF", "Itabirite (metamorphosed variety)", "Taconite"],
+  "class": "sedimentary",
+  "subclass": "chemical (iron-rich)",
+  "formation": {
+    "process": "Chemical precipitation of iron oxides and silica from ancient oceans; subsequently diagenetically altered",
+    "environment": "Precambrian marine basins with anoxic-oxic transitions (Archean and Paleoproterozoic)"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Chert / microcrystalline quartz", "percent_min": 30, "percent_max": 60 },
+      { "mineral": "Hematite", "percent_min": 0, "percent_max": 50 },
+      { "mineral": "Magnetite", "percent_min": 0, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Siderite", "Iron silicates (greenalite, stilpnomelane)", "Carbonates", "Pyrite"],
+    "chemistry_note": "Typically 20-40% Fe; alternating iron-rich and silica-rich bands (mm to cm)"
+  },
+  "texture": {
+    "description": "Thin, alternating bands of iron oxides and chert",
+    "grain_size": "Cryptocrystalline to fine crystalline",
+    "fabric": "Finely banded or laminated, may be folded",
+    "colour": "Red, black, grey, silvery bands"
+  },
+  "physical": {
+    "density": { "min": 2900, "max": 3800, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 10, "unit": "%" },
+    "mohs_hardness": { "min": 5.5, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 80, "max": 350, "unit": "MPa", "note": "Wide range due to banding and weathering; estimated" },
+    "tensile_strength": { "min": 5, "max": 25, "unit": "MPa" },
+    "youngs_modulus": { "min": 40, "max": 100, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Hard and resistant unaltered; supergene-enriched or weathered zones become friable",
+    "discontinuities": "Strong banding, intense folding and jointing",
+    "engineering_uses": ["Iron ore (after beneficiation or enrichment)", "Aggregate", "Ornamental stone (tiger iron)"],
+    "hazards": ["Very abrasive and hard; high drill and cutter wear", "Anisotropy along bands", "Weak, friable enriched ore and pit-slope instability", "Silica dust", "Tailings management"]
+  },
+  "occurrences": ["Hamersley Basin, Western Australia", "Lake Superior region, USA/Canada", "Quadrilatero Ferrifero, Brazil", "Transvaal, South Africa"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

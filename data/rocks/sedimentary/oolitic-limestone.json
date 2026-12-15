@@ -1,0 +1,45 @@
+{
+  "id": "oolitic-limestone",
+  "name": "Oolitic limestone",
+  "aliases": ["Oolite", "Portland stone (type)", "Bath stone (type)"],
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Concentric precipitation of CaCO3 around nuclei in agitated, supersaturated water, followed by cementation",
+    "environment": "Warm, shallow, high-energy marine shoals, tidal bars"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite (ooids)", "percent_min": 60, "percent_max": 100 },
+      { "mineral": "Calcite cement/micrite", "percent_min": 5, "percent_max": 40 }
+    ],
+    "accessory_minerals": ["Shell fragments", "Quartz", "Dolomite", "Clay"],
+    "chemistry_note": "Ooids 0.25-2 mm; originally aragonite, now typically calcite"
+  },
+  "texture": {
+    "description": "Spherical ooids with concentric lamination in a sparry or micritic matrix",
+    "grain_size": "Ooids 0.25-2 mm",
+    "fabric": "Grain-supported, cross-bedded or massive freestone",
+    "colour": "White, cream, buff, pale grey"
+  },
+  "physical": {
+    "density": { "min": 2000, "max": 2600, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 3.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 100, "unit": "MPa" },
+    "tensile_strength": { "min": 1, "max": 8, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 40, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Dissolution, salt weathering and frost damage; surface scaling in polluted air",
+    "discontinuities": "Cross-bedding, bedding, joints, solution-widened",
+    "engineering_uses": ["Freestone building and carving stone", "Cement feedstock", "Aggregate (denser types)", "Reservoir rock"],
+    "hazards": ["Karst features", "Salt crystallisation damage", "Frost susceptibility", "Strength variability with porosity"]
+  },
+  "occurrences": ["Jurassic Oolite, Cotswolds, UK", "Isle of Portland, UK", "Bahamas banks (modern)", "Indiana Limestone, USA"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "mylonite",
+  "name": "Mylonite",
+  "aliases": [
+    "Ultramylonite",
+    "Protomylonite"
+  ],
+  "class": "metamorphic",
+  "subclass": "fault rock",
+  "formation": {
+    "process": "Ductile shear deformation with grain size reduction and dynamic recrystallisation",
+    "environment": "Ductile shear zones, thrusts, detachments",
+    "protolith": "Granite, gneiss, quartzite, other crystalline rocks",
+    "metamorphic_grade": "Greenschist to granulite"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 10,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Feldspar",
+        "percent_min": 10,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Mica / chlorite",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Epidote",
+      "Sericite"
+    ]
+  },
+  "texture": {
+    "description": "Fine-grained, strongly foliated and lineated rock with porphyroclasts in a fine matrix",
+    "grain_size": "Very fine matrix with porphyroclasts",
+    "fabric": "Mylonitic foliation, lineation, S-C fabrics",
+    "colour": "Grey, dark grey, banded"
+  },
+  "physical": {
+    "density": {
+      "min": 2550,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 30,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Very wide range depending on degree of mylonitisation (proto- to ultramylonite). Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 3,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 20,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R6",
+    "weathering_behaviour": "Variable; mica-rich shear surfaces weather readily",
+    "discontinuities": "Strong planar fabric and cohesive but anisotropic zones; adjacent brittle faults",
+    "engineering_uses": [
+      "Generally avoided; sound mylonite as aggregate or foundation"
+    ],
+    "hazards": [
+      "Strongly anisotropic strength",
+      "Foliation-parallel sliding",
+      "Adjacent weak fault zones",
+      "Water inflow along shear zones"
+    ]
+  },
+  "occurrences": [
+    "Moine Thrust (Scotland)",
+    "Alpine Fault, NZ",
+    "Santa Rosa Mylonite, California",
+    "Outer Hebrides"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

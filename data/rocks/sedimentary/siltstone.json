@@ -1,0 +1,45 @@
+{
+  "id": "siltstone",
+  "name": "Siltstone",
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Compaction and cementation of silt-sized particles",
+    "environment": "Floodplains, lakes, deltas, distal marine shelves, turbidite settings"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 40, "percent_max": 80 },
+      { "mineral": "Feldspar", "percent_min": 0, "percent_max": 20 },
+      { "mineral": "Clay minerals and mica", "percent_min": 5, "percent_max": 40 }
+    ],
+    "accessory_minerals": ["Calcite", "Iron oxides", "Pyrite", "Organic matter"],
+    "chemistry_note": "Silica-rich; >2/3 of grains in 4-62 micron range"
+  },
+  "texture": {
+    "description": "Fine, gritty clastic rock, non-fissile to weakly fissile",
+    "grain_size": "4-62 microns",
+    "fabric": "Thin bedded to laminated",
+    "colour": "Grey, brown, red, green"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 2, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 4, "max": 6, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 20, "max": 150, "unit": "MPa" },
+    "tensile_strength": { "min": 2, "max": 15, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 40, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Moderately durable; clay-rich types slake and weaken when wetted",
+    "discontinuities": "Bedding and lamination, closely spaced joints",
+    "engineering_uses": ["Aggregate (limited)", "Foundations", "Fill", "Flagstone"],
+    "hazards": ["Strength anisotropy along laminae", "Slaking of clay-rich varieties", "Frost susceptibility"]
+  },
+  "occurrences": ["Carboniferous Coal Measures", "Triassic Mercia Mudstone margins, UK", "Mississippian siltstones, Appalachians"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Pettijohn, Potter & Siever (1987) Sand and Sandstone", "ISRM Suggested Methods", "Verify values against local test data"]
+}

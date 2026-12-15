@@ -1,0 +1,118 @@
+{
+  "id": "granodiorite",
+  "name": "Granodiorite",
+  "class": "igneous",
+  "subclass": "plutonic (felsic)",
+  "formation": {
+    "process": "Slow crystallisation of intermediate-felsic magma at depth",
+    "environment": "Continental arcs; batholiths"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 35,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 5,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 5,
+        "percent_max": 15
+      },
+      {
+        "mineral": "Hornblende",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Titanite",
+      "Apatite",
+      "Zircon",
+      "Magnetite"
+    ],
+    "chemistry_note": "SiO2 ~63-70 wt%"
+  },
+  "texture": {
+    "description": "Phaneritic, equigranular to porphyritic",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive, isotropic",
+    "colour": "Light to medium grey, speckled"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.4,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 230,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 7,
+      "max": 22,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 75,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Feldspar alters to clay; sheeting and saprolite possible",
+    "discontinuities": "Orthogonal joints and sheeting joints",
+    "engineering_uses": [
+      "Foundations",
+      "Dimension stone",
+      "Aggregate",
+      "Tunnelling"
+    ],
+    "hazards": [
+      "Rockburst at depth",
+      "Weathered zones weak"
+    ]
+  },
+  "occurrences": [
+    "Sierra Nevada batholith, USA",
+    "Peruvian Coastal Batholith",
+    "Lachlan Fold Belt, Australia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

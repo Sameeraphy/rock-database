@@ -1,0 +1,109 @@
+{
+  "id": "tuff",
+  "name": "Tuff",
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic)",
+  "formation": {
+    "process": "Consolidation of volcanic ash and fragments",
+    "environment": "Explosive volcanic fields; ash-fall and ash-flow deposits"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Volcanic ash/glass",
+        "percent_min": 30,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Pumice/lithic fragments",
+        "percent_min": 5,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Crystals",
+        "percent_min": 0,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Zeolites",
+      "Clay",
+      "Quartz"
+    ],
+    "chemistry_note": "Rhyolitic to andesitic; varies widely"
+  },
+  "texture": {
+    "description": "Fine-grained pyroclastic, bedded to massive",
+    "grain_size": "Ash (<2 mm) to lapilli",
+    "fabric": "Bedded or massive",
+    "colour": "White, grey, pink, yellow"
+  },
+  "physical": {
+    "density": {
+      "min": 1000,
+      "max": 2300,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 10,
+      "max": 60,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 1,
+      "max": 60,
+      "unit": "MPa",
+      "note": "Very variable depending on welding, zeolitisation and alteration."
+    },
+    "tensile_strength": {
+      "min": 0.1,
+      "max": 5,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 0.5,
+      "max": 15,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Weathers rapidly; slakes and forms clay",
+    "discontinuities": "Bedding, joints, cavities",
+    "engineering_uses": [
+      "Building stone (soft)",
+      "Lightweight aggregate",
+      "Excavated dwellings"
+    ],
+    "hazards": [
+      "Slaking",
+      "Erosion",
+      "Collapse of cavities",
+      "Variable properties"
+    ]
+  },
+  "occurrences": [
+    "Cappadocia, Turkey",
+    "Campi Flegrei, Italy",
+    "Bandelier, USA"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "conglomerate",
+  "name": "Conglomerate",
+  "aliases": ["Puddingstone (matrix-supported, rounded clasts)"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Lithification of rounded gravel (>2 mm clasts) by cementation and compaction",
+    "environment": "Alluvial fans, braided rivers, beaches, glacial outwash, submarine channels"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Lithic clasts (quartzite, chert, volcanic, granitic, limestone)", "percent_min": 30, "percent_max": 90 },
+      { "mineral": "Sand/mud matrix", "percent_min": 5, "percent_max": 50 },
+      { "mineral": "Cement (silica, calcite, iron oxide)", "percent_min": 3, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Feldspar", "Mica", "Heavy minerals"],
+    "chemistry_note": "Composition reflects source terrain; clast and matrix strengths differ strongly"
+  },
+  "texture": {
+    "description": "Rounded clasts in a finer matrix; clast- or matrix-supported",
+    "grain_size": "Granule to boulder (>2 mm)",
+    "fabric": "Poorly sorted, crudely bedded, imbrication",
+    "colour": "Variable; grey, brown, red"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 25, "unit": "%", "note": "Wide range depending on cementation" },
+    "mohs_hardness": { "min": 5, "max": 7, "unit": "Mohs", "note": "Depends on clast type" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 200, "unit": "MPa", "note": "Wide range; weakly cemented types are much weaker. Testing is difficult due to heterogeneity" },
+    "tensile_strength": { "min": 1, "max": 15, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 60, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Matrix and cement weather preferentially, loosening clasts",
+    "discontinuities": "Bedding, joints that may cut across clasts (well cemented) or go around them",
+    "engineering_uses": ["Aggregate", "Foundations (if well cemented)", "Decorative stone"],
+    "hazards": ["Heterogeneity and sample-size effects", "Raveling of poorly cemented rock", "High permeability in weakly cemented zones"]
+  },
+  "occurrences": ["Montserrat, Spain", "Old Red Sandstone basins, UK", "Molasse, Alps"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

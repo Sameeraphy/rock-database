@@ -1,0 +1,99 @@
+{
+  "id": "dunite",
+  "name": "Dunite",
+  "class": "igneous",
+  "subclass": "plutonic (ultramafic)",
+  "formation": {
+    "process": "Olivine accumulation or mantle residue",
+    "environment": "Ophiolites, zoned Alaskan-type complexes, layered intrusions"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Olivine",
+        "percent_min": 90,
+        "percent_max": 100
+      }
+    ],
+    "accessory_minerals": [
+      "Chromite",
+      "Spinel",
+      "Pyroxene",
+      "Serpentine"
+    ],
+    "chemistry_note": "SiO2 ~40 wt%; MgO >40 wt%"
+  },
+  "texture": {
+    "description": "Phaneritic, granular",
+    "grain_size": "Medium to coarse (1-5 mm)",
+    "fabric": "Massive",
+    "colour": "Olive green to yellow-green; weathers brown"
+  },
+  "physical": {
+    "density": {
+      "min": 3100,
+      "max": 3350,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6.5,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Fresh dunite is strong; serpentinised varieties much weaker."
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 60,
+      "max": 140,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Rapid serpentinisation weakens rock; olivine weathers to iron oxides",
+    "discontinuities": "Serpentinised fractures and shear zones",
+    "engineering_uses": [
+      "Refractory sand and foundry material",
+      "Chromite ore host",
+      "Aggregate"
+    ],
+    "hazards": [
+      "Asbestiform minerals",
+      "Serpentinite swelling",
+      "Metal-rich soils"
+    ]
+  },
+  "occurrences": [
+    "Dun Mountain, New Zealand",
+    "Twin Sisters, USA",
+    "Urals, Russia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

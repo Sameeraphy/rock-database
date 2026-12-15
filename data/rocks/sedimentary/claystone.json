@@ -1,0 +1,44 @@
+{
+  "id": "claystone",
+  "name": "Claystone",
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Compaction and weak cementation of clay-sized particles",
+    "environment": "Deep lakes, lagoons, quiet marine basins, weathering profiles reworked in floodplains"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Clay minerals (kaolinite, illite, smectite)", "percent_min": 50, "percent_max": 95 },
+      { "mineral": "Quartz (fine)", "percent_min": 5, "percent_max": 40 }
+    ],
+    "accessory_minerals": ["Carbonate", "Iron oxides", "Pyrite", "Organic matter"],
+    "chemistry_note": "Clay fraction dominates; mineralogy governs swelling and slaking"
+  },
+  "texture": {
+    "description": "Very fine, smooth, massive rock; breaks blocky",
+    "grain_size": "<4 microns",
+    "fabric": "Massive, non-fissile",
+    "colour": "Grey, green, red, brown"
+  },
+  "physical": {
+    "density": { "min": 1900, "max": 2600, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 40, "unit": "%", "note": "Strongly depth-dependent" },
+    "mohs_hardness": { "min": 1, "max": 2.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 0.5, "max": 40, "unit": "MPa", "note": "Wide range; transitional between soil and rock" },
+    "tensile_strength": { "min": 0.1, "max": 4, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.2, "max": 15, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Slakes quickly; softens to plastic clay on wetting",
+    "discontinuities": "Few; often fissured with polished surfaces after stress relief",
+    "engineering_uses": ["Brick and ceramic raw material", "Sealing/barrier layers", "Nuclear waste repository host (e.g. Opalinus, Boom clay studies)"],
+    "hazards": ["Swelling and shrinkage", "Slaking", "Low strength and creep", "Landslides on slopes"]
+  },
+  "occurrences": ["Opalinus Clay, Switzerland", "London Clay (weakly lithified clay)", "Callovo-Oxfordian claystone, France"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Pettijohn, Potter & Siever (1987) Sand and Sandstone", "ISRM Suggested Methods", "Verify values against local test data"]
+}

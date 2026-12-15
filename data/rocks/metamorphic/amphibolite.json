@@ -1,0 +1,113 @@
+{
+  "id": "amphibolite",
+  "name": "Amphibolite",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Medium- to high-grade regional metamorphism of mafic rocks, dominated by hornblende and plagioclase",
+    "environment": "Orogenic belts, deep crust",
+    "protolith": "Basalt, gabbro, dolerite, marl",
+    "metamorphic_grade": "Medium to high (amphibolite facies)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Hornblende",
+        "percent_min": 40,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Epidote",
+      "Biotite",
+      "Titanite",
+      "Magnetite"
+    ]
+  },
+  "texture": {
+    "description": "Dark, dense rock with aligned prismatic amphibole and plagioclase; weakly foliated to lineated",
+    "grain_size": "Medium to coarse",
+    "fabric": "Nematoblastic, weakly to moderately foliated",
+    "colour": "Dark green to black, speckled"
+  },
+  "physical": {
+    "density": {
+      "min": 2800,
+      "max": 3200,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 280,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 60,
+      "max": 110,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Resistant; weathers slowly to ferruginous clayey soil",
+    "discontinuities": "Moderately developed foliation and joints; lower anisotropy than schists",
+    "engineering_uses": [
+      "Aggregate",
+      "Railway ballast",
+      "Dimension stone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Moderate foliation-controlled sliding",
+      "Rockburst possible at depth",
+      "Hard abrasive rock for tools"
+    ]
+  },
+  "occurrences": [
+    "Scandinavian Caledonides",
+    "Canadian Shield",
+    "Alps",
+    "Scotland"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

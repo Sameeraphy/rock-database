@@ -12,7 +12,8 @@
 
 ## Roadmap
 
-- More rocks: andesite, rhyolite, diorite, gabbro, peridotite, tuff, obsidian, dolomite, chalk, conglomerate, siltstone, coal, slate, schist, phyllite, amphibolite, serpentinite
+- More rocks: regional and commercial varieties, impactites (suevite), meteorites, and further rare igneous types
+- Replace textbook-level ranges with per-value citations from published test data
 - Mineral reference table
 - Rock mass properties (RMR, GSI, Q ranges)
 - Hoek-Brown mi constants, abrasivity (CAI), slake durability

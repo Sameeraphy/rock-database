@@ -1,0 +1,112 @@
+{
+  "id": "granulite",
+  "name": "Granulite",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "High-temperature regional metamorphism, dehydration of feldspathic and mafic protoliths",
+    "environment": "Lower continental crust, Precambrian shields",
+    "protolith": "Granite, gabbro, pelite",
+    "metamorphic_grade": "High (granulite facies, >700 C)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Feldspar",
+        "percent_min": 30,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Pyroxene",
+        "percent_min": 5,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Sillimanite",
+      "Spinel",
+      "Hornblende",
+      "Magnetite"
+    ]
+  },
+  "texture": {
+    "description": "Coarse, granoblastic rock with flattened grains and few hydrous minerals",
+    "grain_size": "Medium to coarse",
+    "fabric": "Granoblastic, weakly to moderately foliated",
+    "colour": "Grey, brown, dark green"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 3100,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 120,
+      "max": 300,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 22,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 60,
+      "max": 110,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Resistant, but retrogression to hydrous minerals may weaken",
+    "discontinuities": "Widely spaced joints, weak to moderate foliation",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Hard and abrasive",
+      "Rockburst in deep excavations",
+      "Moderate foliation-controlled anisotropy"
+    ]
+  },
+  "occurrences": [
+    "Southern India",
+    "Scotland (Lewisian)",
+    "Napier Complex, Antarctica",
+    "Ivrea Zone, Italy"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

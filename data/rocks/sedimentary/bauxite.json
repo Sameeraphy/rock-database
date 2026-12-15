@@ -1,0 +1,49 @@
+{
+  "id": "bauxite",
+  "name": "Bauxite",
+  "aliases": ["Aluminium ore rock"],
+  "class": "sedimentary",
+  "subclass": "residual weathering product",
+  "formation": {
+    "process": "Intense lateritic weathering with desilication of aluminosilicate parent rocks or karst-bauxite accumulation on carbonates",
+    "environment": "Humid tropical lateritic profiles, karst surfaces (karst bauxite)",
+    "protolith": "Aluminosilicate rocks (granite, basalt, shale) or clay residues on limestone"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Gibbsite", "percent_min": 0, "percent_max": 70 },
+      { "mineral": "Boehmite", "percent_min": 0, "percent_max": 60 },
+      { "mineral": "Diaspore", "percent_min": 0, "percent_max": 50 },
+      { "mineral": "Goethite / hematite", "percent_min": 5, "percent_max": 30 },
+      { "mineral": "Kaolinite", "percent_min": 0, "percent_max": 20 }
+    ],
+    "accessory_minerals": ["Anatase", "Quartz", "Rutile", "Siderite"],
+    "chemistry_note": "Al2O3 usually 35-60%; mineral proportions vary strongly by deposit type"
+  },
+  "texture": {
+    "description": "Earthy to pisolitic, nodular or massive, porous rock",
+    "grain_size": "Fine to pisolite gravel size",
+    "fabric": "Pisolitic, concretionary, massive",
+    "colour": "Red, brown, yellow, white, cream"
+  },
+  "physical": {
+    "density": { "min": 1800, "max": 3000, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 45, "unit": "%" },
+    "mohs_hardness": { "min": 1, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 2, "max": 60, "unit": "MPa", "note": "Uncertain; limited data, strong variation between earthy and hard karst bauxite" },
+    "tensile_strength": { "min": 0.2, "max": 6, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.5, "max": 25, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Stable chemically but earthy types soften and degrade when wet",
+    "discontinuities": "Irregular; bedding in karst bauxites, concretionary partings",
+    "engineering_uses": ["Aluminium ore (Bayer process)", "Refractories and abrasives", "Cement additive"],
+    "hazards": ["Red mud (alkaline) waste storage and dam failure risk", "Soft, wet ground and slope instability in pits", "Karst voids below karst-type deposits", "Dust"]
+  },
+  "occurrences": ["Guinea (Boke, Kindia)", "Jamaica", "Weipa, Queensland, Australia", "Hungary", "Guyana and Suriname"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

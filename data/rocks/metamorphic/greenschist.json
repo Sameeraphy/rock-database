@@ -1,0 +1,116 @@
+{
+  "id": "greenschist",
+  "name": "Greenschist",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Low-grade regional metamorphism of mafic rocks, forming chlorite-epidote-albite-actinolite assemblages",
+    "environment": "Orogenic belts, ocean-floor hydrothermal systems",
+    "protolith": "Basalt, tuff, volcaniclastics",
+    "metamorphic_grade": "Low (greenschist facies)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Chlorite",
+        "percent_min": 15,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Actinolite",
+        "percent_min": 10,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Albite",
+        "percent_min": 15,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Epidote",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Quartz",
+      "Calcite",
+      "Magnetite",
+      "Titanite"
+    ]
+  },
+  "texture": {
+    "description": "Fine to medium-grained green schist with foliation from chlorite and actinolite",
+    "grain_size": "Fine to medium",
+    "fabric": "Schistose, moderately anisotropic",
+    "colour": "Green"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 2.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 3,
+      "max": 5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 90,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Moderate; chlorite-rich foliation planes weather to weak clay",
+    "discontinuities": "Closely spaced foliation planes and joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Fill",
+      "Foundations (sound rock)"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Strength anisotropy",
+      "Low-friction chlorite films"
+    ]
+  },
+  "occurrences": [
+    "Alps",
+    "Scottish Dalradian",
+    "Canadian Shield",
+    "Appalachians"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

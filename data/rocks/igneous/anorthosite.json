@@ -1,0 +1,107 @@
+{
+  "id": "anorthosite",
+  "name": "Anorthosite",
+  "class": "igneous",
+  "subclass": "plutonic (mafic, leucocratic)",
+  "formation": {
+    "process": "Plagioclase accumulation in mafic magma chambers",
+    "environment": "Archaean massifs, Proterozoic massif-type bodies, Moon highlands"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 90,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Pyroxene",
+        "percent_min": 0,
+        "percent_max": 10
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Ilmenite",
+      "Magnetite",
+      "Apatite"
+    ],
+    "chemistry_note": "Plagioclase >90% by modal volume"
+  },
+  "texture": {
+    "description": "Phaneritic, cumulate, often coarse",
+    "grain_size": "Medium to very coarse (up to cm)",
+    "fabric": "Massive to weakly layered or foliated",
+    "colour": "White, grey, blue-grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 220,
+      "unit": "MPa",
+      "note": "Wide range reflects coarse grain size and cleavage."
+    },
+    "tensile_strength": {
+      "min": 7,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 90,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Resistant; plagioclase alters to sericite/clay along fractures",
+    "discontinuities": "Joints and shear zones; cleavage-controlled breakage",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Weak altered shear zones",
+      "Ilmenite-bearing varieties"
+    ]
+  },
+  "occurrences": [
+    "Adirondacks, USA",
+    "Nain Plutonic Suite, Canada",
+    "Bushveld, South Africa"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

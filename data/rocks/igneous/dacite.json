@@ -1,0 +1,117 @@
+{
+  "id": "dacite",
+  "name": "Dacite",
+  "class": "igneous",
+  "subclass": "volcanic (intermediate-felsic)",
+  "formation": {
+    "process": "Eruption of silica-rich intermediate lava",
+    "environment": "Volcanic arcs, domes"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 40,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 5,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 0,
+        "percent_max": 15
+      },
+      {
+        "mineral": "Hornblende/biotite",
+        "percent_min": 5,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Glass/groundmass",
+        "percent_min": 10,
+        "percent_max": 50
+      }
+    ],
+    "accessory_minerals": [
+      "Pyroxene",
+      "Magnetite",
+      "Apatite"
+    ],
+    "chemistry_note": "SiO2 ~63-69 wt%"
+  },
+  "texture": {
+    "description": "Aphanitic to porphyritic",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Massive to flow-banded",
+    "colour": "Light to medium grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2300,
+      "max": 2750,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Variable with alteration."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 20,
+      "max": 65,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Variable; alteration reduces strength",
+    "discontinuities": "Cooling joints, flow banding",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations",
+      "Dimension stone"
+    ],
+    "hazards": [
+      "Dome collapse deposits",
+      "Alteration zones weak"
+    ]
+  },
+  "occurrences": [
+    "Mount St Helens, USA",
+    "Andes",
+    "Pacific Northwest"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "troctolite",
+  "name": "Troctolite",
+  "class": "igneous",
+  "subclass": "plutonic (mafic)",
+  "formation": {
+    "process": "Cumulate of plagioclase and olivine",
+    "environment": "Layered intrusions, oceanic crust, Moon"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 40,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 30,
+        "percent_max": 60
+      }
+    ],
+    "accessory_minerals": [
+      "Spinel",
+      "Chromite",
+      "Pyroxene",
+      "Serpentine"
+    ],
+    "chemistry_note": "Olivine gabbro variety lacking pyroxene"
+  },
+  "texture": {
+    "description": "Phaneritic, cumulate; corona textures common",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive to layered",
+    "colour": "Dark with white-grey plagioclase; 'forellenstein'"
+  },
+  "physical": {
+    "density": {
+      "min": 2800,
+      "max": 3050,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 2.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Limited test data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 50,
+      "max": 100,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Olivine serpentinises, weakening the rock",
+    "discontinuities": "Layering and serpentinised joints",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate"
+    ],
+    "hazards": [
+      "Serpentinised zones weak",
+      "Possible asbestiform minerals"
+    ]
+  },
+  "occurrences": [
+    "Rum, Scotland",
+    "Duluth Complex, USA",
+    "Skaergaard, Greenland"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

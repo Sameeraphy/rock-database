@@ -1,0 +1,46 @@
+{
+  "id": "mudstone",
+  "name": "Mudstone",
+  "aliases": ["Mudrock (non-fissile)"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Compaction and lithification of mixed silt and clay mud without pronounced fissility",
+    "environment": "Lakes, lagoons, floodplains, offshore marine shelves and basins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Clay minerals (illite, kaolinite, smectite, chlorite)", "percent_min": 30, "percent_max": 70 },
+      { "mineral": "Quartz", "percent_min": 15, "percent_max": 50 },
+      { "mineral": "Calcite/dolomite", "percent_min": 0, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Feldspar", "Pyrite", "Gypsum", "Organic matter"],
+    "chemistry_note": "Mixed clay and silt; smectite content controls swelling"
+  },
+  "texture": {
+    "description": "Massive, blocky fine-grained rock lacking fissility",
+    "grain_size": "<62 microns",
+    "fabric": "Massive or poorly laminated",
+    "colour": "Grey, red, green, brown"
+  },
+  "physical": {
+    "density": { "min": 2000, "max": 2650, "unit": "kg/m3" },
+    "porosity": { "min": 3, "max": 35, "unit": "%", "note": "Decreases strongly with burial depth" },
+    "mohs_hardness": { "min": 2, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 1, "max": 60, "unit": "MPa", "note": "Wide range; weakly lithified mudstones behave as stiff soils" },
+    "tensile_strength": { "min": 0.2, "max": 6, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.3, "max": 20, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Rapid slaking on wetting and drying; weathers to stiff clay",
+    "discontinuities": "Widely spaced bedding and joints; blocky or conchoidal fracture",
+    "engineering_uses": ["Brick and cement raw material", "Landfill liners (weathered)", "Foundations (with care)"],
+    "hazards": ["Slaking and rapid degradation after excavation", "Swelling (smectite)", "Slope instability and landslides", "Low strength under cyclic wetting"]
+  },
+  "occurrences": ["Mercia Mudstone, UK", "Keuper marls, Germany", "Triassic red beds, Colorado Plateau"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Pettijohn, Potter & Siever (1987) Sand and Sandstone", "ISRM Suggested Methods", "Verify values against local test data"]
+}

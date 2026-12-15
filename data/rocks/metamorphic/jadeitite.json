@@ -1,0 +1,107 @@
+{
+  "id": "jadeitite",
+  "name": "Jadeitite",
+  "aliases": [
+    "Jade (jadeite jade)"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "High-pressure metasomatic crystallisation from fluids in subduction settings",
+    "environment": "Subduction zone serpentinite m\u00e9langes",
+    "protolith": "Fluid-metasomatised oceanic rocks, albite-rich rocks",
+    "metamorphic_grade": "High pressure, low temperature"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Jadeite",
+        "percent_min": 70,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Omphacite / albite / glaucophane",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Zircon",
+      "Titanite",
+      "Phengite",
+      "Analcime"
+    ]
+  },
+  "texture": {
+    "description": "Very tough, compact aggregate of interlocking fine jadeite crystals",
+    "grain_size": "Fine to medium",
+    "fabric": "Interlocking granoblastic, massive",
+    "colour": "Green, white, lavender"
+  },
+  "physical": {
+    "density": {
+      "min": 3200,
+      "max": 3400,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6.5,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 150,
+      "max": 400,
+      "unit": "MPa",
+      "note": "Little geotechnical test data; ranges estimated."
+    },
+    "tensile_strength": {
+      "min": 15,
+      "max": 35,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 80,
+      "max": 160,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Extremely resistant",
+    "discontinuities": "Small lenses and boulders in serpentinite; few joints",
+    "engineering_uses": [
+      "Gemstone and carving",
+      "Tools"
+    ],
+    "hazards": [
+      "Rare occurrence; limited engineering relevance",
+      "Associated with weak serpentinite"
+    ]
+  },
+  "occurrences": [
+    "Myanmar (Hpakant)",
+    "Guatemala (Motagua)",
+    "Japan (Itoigawa)",
+    "California"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

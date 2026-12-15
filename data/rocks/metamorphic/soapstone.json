@@ -1,0 +1,114 @@
+{
+  "id": "soapstone",
+  "name": "Soapstone",
+  "aliases": [
+    "Steatite"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Metamorphism and metasomatism of ultramafic rock producing massive talc-rich rock",
+    "environment": "Shear zones and ultramafic bodies in orogenic belts",
+    "protolith": "Peridotite, dunite, serpentinite",
+    "metamorphic_grade": "Low to medium"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Talc",
+        "percent_min": 30,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Chlorite",
+        "percent_min": 0,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Magnesite / carbonate",
+        "percent_min": 0,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Amphibole",
+      "Dolomite"
+    ]
+  },
+  "texture": {
+    "description": "Massive, soft, soapy-feeling rock easily carved with a knife",
+    "grain_size": "Fine to medium",
+    "fabric": "Massive to weakly foliated",
+    "colour": "Grey-green, grey, bluish"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 1,
+      "max": 2.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 60,
+      "unit": "MPa",
+      "note": "Wide range because talc content controls strength."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 8,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 10,
+      "max": 35,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Chemically inert but soft; surface scratches easily",
+    "discontinuities": "Few joints but weak talc shear planes where foliated",
+    "engineering_uses": [
+      "Carving and sculpture",
+      "Stoves and countertops",
+      "Heat-retaining cookware and linings",
+      "Electrical insulators"
+    ],
+    "hazards": [
+      "Asbestiform tremolite or serpentine can occur: dust hazard when cutting",
+      "Talc-lined planes with very low friction",
+      "Squeezing in tunnels"
+    ]
+  },
+  "occurrences": [
+    "Brazil (Minas Gerais)",
+    "Finland",
+    "Norway",
+    "Appalachians"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

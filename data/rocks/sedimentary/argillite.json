@@ -1,0 +1,46 @@
+{
+  "id": "argillite",
+  "name": "Argillite",
+  "aliases": ["Indurated mudstone", "Hardened claystone"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Strong compaction, cementation and incipient low-grade metamorphism of mud, without developing slaty cleavage",
+    "environment": "Deeply buried marine and lacustrine basins; folded orogenic and Precambrian sequences"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Clay minerals / sericite / chlorite", "percent_min": 30, "percent_max": 70 },
+      { "mineral": "Quartz", "percent_min": 20, "percent_max": 60 },
+      { "mineral": "Feldspar", "percent_min": 0, "percent_max": 15 }
+    ],
+    "accessory_minerals": ["Pyrite", "Iron oxides", "Carbonate", "Organic matter"],
+    "chemistry_note": "Intermediate between mudstone and slate; smectite largely converted to illite/chlorite"
+  },
+  "texture": {
+    "description": "Hard, dense, fine-grained rock lacking cleavage; splintery fracture",
+    "grain_size": "<62 microns",
+    "fabric": "Massive to laminated, non-cleaved",
+    "colour": "Dark grey, black, green, red-brown"
+  },
+  "physical": {
+    "density": { "min": 2450, "max": 2800, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 10, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 40, "max": 200, "unit": "MPa" },
+    "tensile_strength": { "min": 3, "max": 20, "unit": "MPa" },
+    "youngs_modulus": { "min": 10, "max": 60, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "More durable than mudstone; weathers to flaky fragments and clay",
+    "discontinuities": "Closely spaced joints, bedding, tectonic fractures",
+    "engineering_uses": ["Aggregate", "Fill", "Foundations (sound rock)", "Carving stone (e.g. argillite of Haida Gwaii)"],
+    "hazards": ["Strength anisotropy along laminae", "Weathering and slaking in shaly horizons", "Tectonic shear zones", "Pyrite oxidation and acid drainage"]
+  },
+  "occurrences": ["Haida Gwaii, Canada", "Precambrian Belt Supergroup, Montana", "Torlesse terrane, New Zealand", "Ordovician sequences, Appalachians"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Pettijohn, Potter & Siever (1987) Sand and Sandstone", "ISRM Suggested Methods", "Verify values against local test data"]
+}

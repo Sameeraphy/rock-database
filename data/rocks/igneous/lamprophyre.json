@@ -1,0 +1,112 @@
+{
+  "id": "lamprophyre",
+  "name": "Lamprophyre",
+  "class": "igneous",
+  "subclass": "hypabyssal (mafic-ultramafic dyke)",
+  "formation": {
+    "process": "Crystallisation of volatile-rich mantle-derived melt",
+    "environment": "Dykes and sills associated with orogenic and alkaline settings"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Biotite/phlogopite",
+        "percent_min": 10,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Hornblende/amphibole",
+        "percent_min": 0,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 0,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Feldspar (groundmass)",
+        "percent_min": 0,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Apatite",
+      "Olivine",
+      "Magnetite",
+      "Calcite"
+    ],
+    "chemistry_note": "Mafic to ultramafic, K-rich, volatile-rich"
+  },
+  "texture": {
+    "description": "Porphyritic with mafic phenocrysts in feldspar-rich groundmass",
+    "grain_size": "Fine to medium",
+    "fabric": "Massive, porphyritic",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 4,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Limited data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 6,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Mafic minerals alter to clay and chlorite; weathers to soft zones",
+    "discontinuities": "Dykes; sheeted joints",
+    "engineering_uses": [
+      "Aggregate (local)",
+      "Host of gold and diamond in some provinces"
+    ],
+    "hazards": [
+      "Weakness in altered dykes",
+      "Narrow zones affect excavations"
+    ]
+  },
+  "occurrences": [
+    "Scotland",
+    "Colorado, USA",
+    "Yilgarn, Australia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

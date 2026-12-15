@@ -1,0 +1,114 @@
+{
+  "id": "talc-schist",
+  "name": "Talc Schist",
+  "aliases": [
+    "Talcose schist"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Hydration and metamorphism of ultramafic rocks or siliceous dolomites producing talc-dominated schistosity",
+    "environment": "Shear zones in ophiolites, greenstone belts",
+    "protolith": "Peridotite, serpentinite, dolomite",
+    "metamorphic_grade": "Low to medium"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Talc",
+        "percent_min": 40,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Chlorite",
+        "percent_min": 0,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Magnesite / carbonate",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Tremolite",
+      "Serpentine",
+      "Dolomite"
+    ]
+  },
+  "texture": {
+    "description": "Very soft, greasy-feeling schist composed largely of talc flakes",
+    "grain_size": "Fine to medium",
+    "fabric": "Schistose, soapy lustre",
+    "colour": "Pale green, white, grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 1,
+      "max": 2,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 5,
+      "max": 50,
+      "unit": "MPa",
+      "note": "Very weak rock; ranges are wide and uncertain. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 0.5,
+      "max": 5,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 3,
+      "max": 25,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.4,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R2",
+    "weathering_behaviour": "Soft, easily degraded; weathers to slippery soil",
+    "discontinuities": "Talc films have extremely low friction (residual friction angle ~10-20 degrees); shear zones common",
+    "engineering_uses": [
+      "Talc production (industrial filler)",
+      "Carving stone (compact varieties)"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Very low frictional strength",
+      "Squeezing and swelling-like deformation in tunnels",
+      "Asbestiform amphibole or serpentine contamination possible"
+    ]
+  },
+  "occurrences": [
+    "Italy (Alps)",
+    "Finland",
+    "Appalachians",
+    "Western Australia"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

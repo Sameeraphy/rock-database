@@ -1,0 +1,46 @@
+{
+  "id": "breccia",
+  "name": "Breccia",
+  "aliases": ["Sedimentary breccia"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Cementation of angular rock fragments with little transport",
+    "environment": "Talus slopes, alluvial fans, debris flows, collapse (karst/evaporite dissolution) zones"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Angular lithic clasts", "percent_min": 30, "percent_max": 90 },
+      { "mineral": "Fine matrix", "percent_min": 5, "percent_max": 50 },
+      { "mineral": "Cement (calcite, silica, iron oxide)", "percent_min": 3, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Quartz", "Clay minerals"],
+    "chemistry_note": "Composition follows local source rock; often monomict"
+  },
+  "texture": {
+    "description": "Angular clasts >2 mm in finer matrix or cement",
+    "grain_size": "Granule to boulder",
+    "fabric": "Very poorly sorted, chaotic or crudely bedded",
+    "colour": "Variable; commonly red, brown, grey"
+  },
+  "physical": {
+    "density": { "min": 2100, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 25, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 7, "unit": "Mohs", "note": "Depends on clast type" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 150, "unit": "MPa", "note": "Very variable; wide range due to heterogeneity" },
+    "tensile_strength": { "min": 1, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 50, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Matrix weathers faster than clasts; may disintegrate",
+    "discontinuities": "Irregular; poorly defined bedding, joints deflected around clasts",
+    "engineering_uses": ["Aggregate", "Ornamental stone (polished)", "Fill"],
+    "hazards": ["Heterogeneity and variable strength", "Instability of collapse-breccia zones (voids)", "Raveling when weakly cemented"]
+  },
+  "occurrences": ["Verona rosso (Italy)", "Permian breccias, NW England", "Collapse breccias above evaporites"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

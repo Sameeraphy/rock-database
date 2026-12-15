@@ -1,0 +1,107 @@
+{
+  "id": "komatiite",
+  "name": "Komatiite",
+  "class": "igneous",
+  "subclass": "volcanic (ultramafic)",
+  "formation": {
+    "process": "Eruption of very hot, low-viscosity ultramafic lavas",
+    "environment": "Archaean greenstone belts"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Olivine (often serpentinised)",
+        "percent_min": 20,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 10,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Glass/devitrified matrix",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Chromite",
+      "Serpentine",
+      "Chlorite",
+      "Tremolite"
+    ],
+    "chemistry_note": "MgO >18 wt%, SiO2 <45 wt%"
+  },
+  "texture": {
+    "description": "Spinifex (elongate skeletal olivine/pyroxene blades) to cumulate",
+    "grain_size": "Fine to coarse blades",
+    "fabric": "Massive, flow-layered",
+    "colour": "Dark green to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 3200,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 70,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Most komatiites are altered; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 100,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Commonly metamorphosed and serpentinised, reducing strength",
+    "discontinuities": "Flow contacts, pillows, shear zones",
+    "engineering_uses": [
+      "Nickel sulphide host",
+      "Aggregate"
+    ],
+    "hazards": [
+      "Serpentinised zones weak",
+      "Possible asbestiform minerals"
+    ]
+  },
+  "occurrences": [
+    "Barberton, South Africa",
+    "Kambalda, Australia",
+    "Abitibi, Canada"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

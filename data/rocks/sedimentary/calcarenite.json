@@ -1,0 +1,46 @@
+{
+  "id": "calcarenite",
+  "name": "Calcarenite",
+  "aliases": ["Calcareous sandstone (carbonate sand rock)", "Bioclastic grainstone"],
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Cementation of sand-sized carbonate grains (shell fragments, ooids, intraclasts)",
+    "environment": "Shallow marine shelves, beaches, coastal dunes (aeolianite), shoals"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite (bioclasts and cement)", "percent_min": 60, "percent_max": 100 },
+      { "mineral": "Aragonite", "percent_min": 0, "percent_max": 20 },
+      { "mineral": "Quartz sand", "percent_min": 0, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Dolomite", "Glauconite", "Clay"],
+    "chemistry_note": "Carbonate grains 0.0625-2 mm"
+  },
+  "texture": {
+    "description": "Sand-sized carbonate grains with sparry or micritic cement; porous",
+    "grain_size": "0.0625-2 mm",
+    "fabric": "Cross-bedded or massive, grain supported",
+    "colour": "Cream, yellow, buff, white"
+  },
+  "physical": {
+    "density": { "min": 1700, "max": 2500, "unit": "kg/m3" },
+    "porosity": { "min": 5, "max": 45, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 3.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 2, "max": 80, "unit": "MPa", "note": "Wide range from weakly to well cemented" },
+    "tensile_strength": { "min": 0.3, "max": 7, "unit": "MPa" },
+    "youngs_modulus": { "min": 1, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Dissolves and erodes; salt weathering on coastal exposures",
+    "discontinuities": "Cross-bedding, vertical joints, karst cavities",
+    "engineering_uses": ["Building and dimension stone (e.g. Maltese globigerina, Pietra leccese)", "Aggregate (denser types)", "Reservoir rock"],
+    "hazards": ["Karst features and cavities", "Strength loss on saturation", "Salt crystallisation damage", "Cliff and coastal erosion", "Collapsible, weakly cemented zones"]
+  },
+  "occurrences": ["Malta (Globigerina Limestone)", "Apulia, Italy", "Western Australia (Tamala Limestone)", "Bermuda"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

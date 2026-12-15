@@ -1,0 +1,113 @@
+{
+  "id": "nepheline-syenite",
+  "name": "Nepheline syenite",
+  "class": "igneous",
+  "subclass": "plutonic (alkaline)",
+  "formation": {
+    "process": "Crystallisation of silica-undersaturated alkaline magma",
+    "environment": "Continental rifts, alkaline complexes"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 50,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Nepheline",
+        "percent_min": 10,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Pyroxene/amphibole",
+        "percent_min": 0,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Sodalite",
+      "Cancrinite",
+      "Titanite",
+      "Apatite",
+      "Zircon"
+    ],
+    "chemistry_note": "SiO2 ~50-60 wt%; no free quartz"
+  },
+  "texture": {
+    "description": "Phaneritic, equigranular to porphyritic",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive; may be trachytoid",
+    "colour": "Grey, pink, white"
+  },
+  "physical": {
+    "density": {
+      "min": 2550,
+      "max": 2750,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 2.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 220,
+      "unit": "MPa",
+      "note": "Limited test data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 6,
+      "max": 18,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 35,
+      "max": 75,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Nepheline weathers faster than feldspar, giving clays and zeolites",
+    "discontinuities": "Joints; altered zones",
+    "engineering_uses": [
+      "Glass and ceramics feedstock",
+      "Aggregate"
+    ],
+    "hazards": [
+      "Weathering of nepheline weakens the rock",
+      "Radioactive accessory minerals in some bodies"
+    ]
+  },
+  "occurrences": [
+    "Ontario, Canada",
+    "Kola Peninsula, Russia",
+    "Norway"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

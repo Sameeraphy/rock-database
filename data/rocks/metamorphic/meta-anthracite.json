@@ -1,0 +1,110 @@
+{
+  "id": "meta-anthracite",
+  "name": "Meta-anthracite",
+  "aliases": [
+    "Metaanthracite"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Highest-rank coal metamorphism approaching graphite, with elevated temperature and pressure",
+    "environment": "Deformed coal basins, orogenic belts",
+    "protolith": "Anthracite coal",
+    "metamorphic_grade": "Low to medium"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Carbon (graphitic, >95%)",
+        "percent_min": 90,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Mineral matter",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Pyrite",
+      "Quartz",
+      "Clay minerals",
+      "Mica"
+    ]
+  },
+  "texture": {
+    "description": "Black, lustrous, brittle high-carbon rock with conchoidal fracture, nearly graphitic",
+    "grain_size": "Very fine",
+    "fabric": "Massive, brittle; sometimes bedded",
+    "colour": "Black, metallic lustre"
+  },
+  "physical": {
+    "density": {
+      "min": 1500,
+      "max": 1800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 3,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 60,
+      "unit": "MPa",
+      "note": "Ranges estimated from coal literature; limited test data."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 6,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 3,
+      "max": 15,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.4,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Resistant to weathering but fractures readily",
+    "discontinuities": "Cleat/joint systems and bedding; mining-induced fractures",
+    "engineering_uses": [
+      "Fuel (historically)",
+      "Carbon source",
+      "Industrial uses"
+    ],
+    "hazards": [
+      "Coal-seam gas (methane) and outburst risk",
+      "Spontaneous combustion potential",
+      "Brittle failure",
+      "Fines and dust hazard"
+    ]
+  },
+  "occurrences": [
+    "Pennsylvania anthracite region",
+    "South Wales",
+    "Vietnam",
+    "Russia"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

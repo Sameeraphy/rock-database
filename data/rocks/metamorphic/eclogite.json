@@ -1,0 +1,105 @@
+{
+  "id": "eclogite",
+  "name": "Eclogite",
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "High- to ultrahigh-pressure metamorphism of mafic rock",
+    "environment": "Subduction zones, thickened continental roots",
+    "protolith": "Basalt, gabbro",
+    "metamorphic_grade": "Very high pressure (eclogite facies)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Omphacite",
+        "percent_min": 40,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Garnet (pyrope-almandine)",
+        "percent_min": 25,
+        "percent_max": 50
+      }
+    ],
+    "accessory_minerals": [
+      "Rutile",
+      "Kyanite",
+      "Quartz / coesite",
+      "Phengite",
+      "Zoisite"
+    ]
+  },
+  "texture": {
+    "description": "Dense, bimineralic rock with red garnet in green omphacite matrix; typically massive",
+    "grain_size": "Medium to coarse",
+    "fabric": "Granoblastic, massive to weakly foliated",
+    "colour": "Green and red"
+  },
+  "physical": {
+    "density": {
+      "min": 3300,
+      "max": 3600,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 150,
+      "max": 350,
+      "unit": "MPa",
+      "note": "Limited published mechanical data; ranges estimated and wide."
+    },
+    "tensile_strength": {
+      "min": 10,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 90,
+      "max": 160,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Very resistant; retrograde alteration to amphibolite along shears",
+    "discontinuities": "Widely spaced joints; occurs in small lenses within gneiss",
+    "engineering_uses": [
+      "Research and gem (garnet) source",
+      "Aggregate (locally)"
+    ],
+    "hazards": [
+      "Extremely hard and abrasive to tools",
+      "Rare outcrops; limited engineering relevance"
+    ]
+  },
+  "occurrences": [
+    "Western Gneiss Region (Norway)",
+    "Alps (Zermatt-Saas)",
+    "Dabie-Sulu (China)",
+    "Franciscan Complex"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

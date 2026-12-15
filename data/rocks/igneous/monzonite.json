@@ -1,0 +1,116 @@
+{
+  "id": "monzonite",
+  "name": "Monzonite",
+  "class": "igneous",
+  "subclass": "plutonic (intermediate)",
+  "formation": {
+    "process": "Crystallisation of intermediate alkaline magma",
+    "environment": "Arc and post-collisional plutons"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 35,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 35,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Hornblende",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Pyroxene",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Apatite",
+      "Magnetite",
+      "Titanite"
+    ],
+    "chemistry_note": "SiO2 ~52-63 wt%; plagioclase ~ alkali feldspar"
+  },
+  "texture": {
+    "description": "Phaneritic, equigranular to porphyritic",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive, isotropic",
+    "colour": "Grey to pinkish grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 240,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Moderate; feldspar and mafics alter to clay/chlorite",
+    "discontinuities": "Blocky joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations",
+      "Dimension stone"
+    ],
+    "hazards": [
+      "Rockburst at depth",
+      "Often associated with mineralised, altered zones"
+    ]
+  },
+  "occurrences": [
+    "Monzoni, Italy",
+    "Bingham Canyon, USA",
+    "Colorado Front Range"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

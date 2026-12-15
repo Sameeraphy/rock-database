@@ -1,0 +1,45 @@
+{
+  "id": "chert",
+  "name": "Chert",
+  "aliases": ["Hornstone", "Jasper (red variety)"],
+  "class": "sedimentary",
+  "subclass": "siliceous",
+  "formation": {
+    "process": "Diagenetic recrystallisation of biogenic opal-A (silica ooze) or direct silica precipitation and replacement",
+    "environment": "Deep ocean basins, bedded cherts; nodules in carbonate sequences"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Microcrystalline quartz", "percent_min": 80, "percent_max": 100 },
+      { "mineral": "Chalcedony / opal-CT", "percent_min": 0, "percent_max": 20 }
+    ],
+    "accessory_minerals": ["Iron oxides", "Clay", "Carbonate", "Organic matter"],
+    "chemistry_note": "SiO2 > 90%"
+  },
+  "texture": {
+    "description": "Dense, hard, microcrystalline rock with conchoidal fracture",
+    "grain_size": "Cryptocrystalline (<30 microns)",
+    "fabric": "Massive, bedded or nodular",
+    "colour": "Grey, black, brown, red, green"
+  },
+  "physical": {
+    "density": { "min": 2350, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 10, "unit": "%" },
+    "mohs_hardness": { "min": 6.5, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 100, "max": 400, "unit": "MPa" },
+    "tensile_strength": { "min": 8, "max": 25, "unit": "MPa" },
+    "youngs_modulus": { "min": 30, "max": 90, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.25, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Highly resistant; rinds of weathering are thin",
+    "discontinuities": "Closely spaced joints, bedding in ribbon chert; thin shale partings",
+    "engineering_uses": ["Aggregate and ballast (very hard)", "Road metal", "Historic tool stone"],
+    "hazards": ["Alkali-silica reaction in concrete (opaline/strained varieties)", "Extreme abrasiveness", "Silica dust (silicosis)", "Sharp, splintery fragments"]
+  },
+  "occurrences": ["Franciscan Complex, California", "Gunflint Chert, Ontario", "Rhynie Chert, Scotland", "Lower Carboniferous cherts, Ireland"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "chlorite-schist",
+  "name": "Chlorite Schist",
+  "aliases": [
+    "Green schist (chloritic)"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Low-grade metamorphism of mafic rocks or Mg-Fe-rich pelites with chlorite dominating the foliation",
+    "environment": "Orogenic belts, ophiolite and greenstone terranes",
+    "protolith": "Basalt, tuff, mafic volcaniclastics",
+    "metamorphic_grade": "Low (greenschist)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Chlorite",
+        "percent_min": 40,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 5,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Albite / epidote",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Actinolite",
+      "Magnetite",
+      "Calcite",
+      "Talc"
+    ]
+  },
+  "texture": {
+    "description": "Green, soft, scaly schist with chlorite flakes defining a continuous foliation",
+    "grain_size": "Fine to medium",
+    "fabric": "Schistose, soft, anisotropic",
+    "colour": "Green to dark green"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 3,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 80,
+      "unit": "MPa",
+      "note": "Ranges widened due to sparse test data. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 8,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 8,
+      "max": 40,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Weathers to slippery clayey soil with low shear strength",
+    "discontinuities": "Closely spaced chlorite-lined foliation with very low friction",
+    "engineering_uses": [
+      "Limited; mostly encountered as weak foundation/tunnel rock"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Very low shear strength on chlorite films",
+      "Squeezing and slaking in tunnels",
+      "Long-term creep"
+    ]
+  },
+  "occurrences": [
+    "Alps",
+    "Appalachians",
+    "Archean greenstone belts"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

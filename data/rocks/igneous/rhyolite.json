@@ -1,0 +1,112 @@
+{
+  "id": "rhyolite",
+  "name": "Rhyolite",
+  "class": "igneous",
+  "subclass": "volcanic (felsic)",
+  "formation": {
+    "process": "Eruption of high-silica lava",
+    "environment": "Continental arcs, hotspots, calderas"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 15,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 20,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Glass/groundmass",
+        "percent_min": 10,
+        "percent_max": 70
+      }
+    ],
+    "accessory_minerals": [
+      "Biotite",
+      "Magnetite",
+      "Zircon"
+    ],
+    "chemistry_note": "SiO2 >69 wt%"
+  },
+  "texture": {
+    "description": "Aphanitic to porphyritic; flow banding, spherulitic, vesicular",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Flow-banded to massive",
+    "colour": "Pink, grey, cream, red"
+  },
+  "physical": {
+    "density": {
+      "min": 2200,
+      "max": 2650,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 15,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Variable porosity gives wide ranges."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 15,
+      "max": 65,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Devitrification and alteration; clay-rich where hydrothermally altered",
+    "discontinuities": "Flow banding, columnar and sheet joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Alteration zones weak",
+      "Silica dust (crystalline silica)"
+    ]
+  },
+  "occurrences": [
+    "Yellowstone, USA",
+    "Taupo Volcanic Zone, NZ",
+    "Iceland"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "paragneiss",
+  "name": "Paragneiss",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Medium- to high-grade metamorphism of sedimentary protoliths",
+    "environment": "Orogenic belts, deep crust",
+    "protolith": "Greywacke, sandstone, shale, arkose",
+    "metamorphic_grade": "Medium to high"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 25,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Feldspar",
+        "percent_min": 15,
+        "percent_max": 45
+      },
+      {
+        "mineral": "Biotite / muscovite",
+        "percent_min": 10,
+        "percent_max": 35
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Sillimanite",
+      "Kyanite",
+      "Cordierite",
+      "Graphite"
+    ]
+  },
+  "texture": {
+    "description": "Banded to foliated gneiss with mica-rich layers inherited from sedimentary compositional layering",
+    "grain_size": "Medium to coarse",
+    "fabric": "Gneissic, foliated, strongly anisotropic",
+    "colour": "Grey, brown, banded"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 60,
+      "max": 230,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 4,
+      "max": 18,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 25,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Mica-rich layers weather preferentially",
+    "discontinuities": "Strong foliation and compositional layering; more anisotropic than orthogneiss",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations",
+      "Tunnelling host rock",
+      "Dimension stone"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Pronounced anisotropy",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Black Forest, Germany",
+    "Bohemian Massif",
+    "Scottish Moine",
+    "Himalaya"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

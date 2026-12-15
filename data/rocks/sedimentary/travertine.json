@@ -1,0 +1,44 @@
+{
+  "id": "travertine",
+  "name": "Travertine",
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Chemical precipitation of calcite/aragonite from CO2-degassing, often thermal, calcium-bicarbonate waters",
+    "environment": "Hot springs, spring-fed streams and terraces, cave deposits"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite", "percent_min": 90, "percent_max": 100 },
+      { "mineral": "Aragonite", "percent_min": 0, "percent_max": 10 }
+    ],
+    "accessory_minerals": ["Iron oxides", "Clay", "Organic matter", "Silica"],
+    "chemistry_note": "Nearly pure CaCO3; reacts with dilute HCl"
+  },
+  "texture": {
+    "description": "Banded, porous to dense crystalline carbonate with elongated vugs",
+    "grain_size": "Micro- to fine crystalline",
+    "fabric": "Layered, laminated, vuggy",
+    "colour": "Cream, tan, ivory, light brown"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2680, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 4, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 20, "max": 120, "unit": "MPa", "note": "Strength is anisotropic relative to layering" },
+    "tensile_strength": { "min": 2, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 10, "max": 60, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Dissolved by acidic water; vugs enlarge",
+    "discontinuities": "Layering, vugs, cavities, desiccation joints",
+    "engineering_uses": ["Dimension and facing stone", "Flooring", "Cement (limited)"],
+    "hazards": ["Hidden cavities and voids", "Dissolution", "Anisotropic strength", "Weathering of polished surfaces"]
+  },
+  "occurrences": ["Tivoli, Italy", "Pamukkale, Turkey", "Yellowstone Mammoth Hot Springs, USA"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

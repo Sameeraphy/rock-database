@@ -1,0 +1,115 @@
+{
+  "id": "pegmatite",
+  "name": "Pegmatite",
+  "class": "igneous",
+  "subclass": "plutonic / dyke",
+  "formation": {
+    "process": "Late-stage crystallisation from volatile-rich residual melt",
+    "environment": "Dykes and veins around granitic plutons"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 30,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 0,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Muscovite",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Tourmaline",
+      "Beryl",
+      "Spodumene",
+      "Garnet",
+      "Biotite",
+      "Apatite"
+    ],
+    "chemistry_note": "Typically granitic composition enriched in volatiles and incompatible elements"
+  },
+  "texture": {
+    "description": "Pegmatitic: extremely coarse, often graphic or zoned",
+    "grain_size": "Very coarse (>2.5 cm; crystals up to metres)",
+    "fabric": "Massive, zoned",
+    "colour": "Pink, white, grey; variable"
+  },
+  "physical": {
+    "density": {
+      "min": 2550,
+      "max": 2750,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 2.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Coarse grain size makes laboratory values unrepresentative; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 4,
+      "max": 15,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Feldspar kaolinises readily; weathered zones common",
+    "discontinuities": "Irregular, dyke contacts; large crystals with cleavage planes",
+    "engineering_uses": [
+      "Feldspar and mica industrial mineral",
+      "Lithium, tantalum and gem source"
+    ],
+    "hazards": [
+      "Large crystals make samples unrepresentative",
+      "Weak kaolinised zones",
+      "Radioactive minerals in some bodies"
+    ]
+  },
+  "occurrences": [
+    "Black Hills, USA",
+    "Minas Gerais, Brazil",
+    "Pilbara, Australia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

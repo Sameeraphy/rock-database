@@ -1,0 +1,47 @@
+{
+  "id": "litharenite",
+  "name": "Litharenite",
+  "aliases": ["Lithic arenite", "Lithic sandstone"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Cementation of sand rich in rock fragments derived from supracrustal source rocks",
+    "environment": "Fluvial, deltaic and foreland-basin settings, orogenic sediment sources"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 30, "percent_max": 70 },
+      { "mineral": "Lithic fragments (sedimentary, volcanic, low-grade metamorphic)", "percent_min": 25, "percent_max": 60 },
+      { "mineral": "Feldspar", "percent_min": 0, "percent_max": 25 },
+      { "mineral": "Cement/matrix (calcite, silica, clay)", "percent_min": 2, "percent_max": 25 }
+    ],
+    "accessory_minerals": ["Mica", "Chlorite", "Heavy minerals"],
+    "chemistry_note": "Rock fragments exceed feldspar in framework; matrix <15%"
+  },
+  "texture": {
+    "description": "Sand-sized grains with prominent rock fragments, moderately sorted",
+    "grain_size": "0.06-2 mm",
+    "fabric": "Bedded, cross-bedded",
+    "colour": "Grey, greenish grey, brown"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 2, "max": 25, "unit": "%", "note": "Ductile grain compaction can reduce porosity strongly" },
+    "mohs_hardness": { "min": 5, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 20, "max": 200, "unit": "MPa" },
+    "tensile_strength": { "min": 2, "max": 18, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 50, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Unstable lithic grains weather to clay; moderately durable",
+    "discontinuities": "Bedding, cross-bedding, joints",
+    "engineering_uses": ["Building stone", "Aggregate", "Foundations", "Reservoir rock (hydrocarbons, groundwater)"],
+    "hazards": ["Clay from lithic breakdown reduces strength when wet", "Variable cementation", "Strength anisotropy along bedding"]
+  },
+  "occurrences": ["Carboniferous Coal Measures sandstones, UK", "Mesaverde Group, USA", "Molasse basins of the Alps"],
+  "references": ["Pettijohn, Potter & Siever (1987) Sand and Sandstone", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

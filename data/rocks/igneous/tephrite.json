@@ -1,0 +1,113 @@
+{
+  "id": "tephrite",
+  "name": "Tephrite",
+  "aliases": [
+    "Basanite"
+  ],
+  "class": "igneous",
+  "subclass": "volcanic (alkaline)",
+  "formation": {
+    "process": "Eruption of silica-undersaturated mafic lava",
+    "environment": "Continental rifts, ocean islands"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 20,
+        "percent_max": 45
+      },
+      {
+        "mineral": "Nepheline/leucite/glass",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Apatite"
+    ],
+    "chemistry_note": "SiO2 ~41-52 wt%; foid-bearing, alkaline; basanite contains olivine"
+  },
+  "texture": {
+    "description": "Aphanitic to porphyritic",
+    "grain_size": "Fine",
+    "fabric": "Massive",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2500,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Limited data; ranges inferred from basalt analogues."
+    },
+    "tensile_strength": {
+      "min": 7,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Alters slowly to clays and zeolites",
+    "discontinuities": "Columnar and cooling joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Weak altered zones",
+      "Vesicular zones"
+    ]
+  },
+  "occurrences": [
+    "Vesuvius, Italy",
+    "East African Rift",
+    "Canary Islands"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

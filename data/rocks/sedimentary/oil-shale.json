@@ -1,0 +1,47 @@
+{
+  "id": "oil-shale",
+  "name": "Oil shale",
+  "aliases": ["Kerogen shale", "Kukersite (Estonian type)"],
+  "class": "sedimentary",
+  "subclass": "organic-rich fine-grained",
+  "formation": {
+    "process": "Accumulation of algal and organic matter in fine sediment; immature kerogen yields oil on heating",
+    "environment": "Lakes, lagoons and shallow marine basins under anoxic conditions"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Kerogen (organic matter)", "percent_min": 5, "percent_max": 40 },
+      { "mineral": "Carbonates (calcite, dolomite)", "percent_min": 10, "percent_max": 60 },
+      { "mineral": "Clay minerals", "percent_min": 10, "percent_max": 40 },
+      { "mineral": "Quartz", "percent_min": 5, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Pyrite", "Analcime", "Nahcolite", "Feldspar"],
+    "chemistry_note": "Kerogen is organic matter, listed as a 'mineral' entry; oil yield typically 40-200 L/tonne"
+  },
+  "texture": {
+    "description": "Finely laminated, dense, organic-rich mudrock/marlstone",
+    "grain_size": "Clay to silt",
+    "fabric": "Thinly laminated (varved), fissile to tough",
+    "colour": "Dark brown, black, dark grey"
+  },
+  "physical": {
+    "density": { "min": 1500, "max": 2500, "unit": "kg/m3", "note": "Density decreases with kerogen content" },
+    "porosity": { "min": 1, "max": 20, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 10, "max": 120, "unit": "MPa", "note": "Uncertain; strongly anisotropic and kerogen/mineral dependent" },
+    "tensile_strength": { "min": 1, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 2, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Slakes and fragments along laminae; organic matter oxidises",
+    "discontinuities": "Closely spaced laminae and bedding planes",
+    "engineering_uses": ["Shale oil and gas feedstock", "Direct combustion fuel", "Cement and filler (spent shale)"],
+    "hazards": ["Spontaneous combustion of stockpiles", "Methane and hydrogen sulphide emissions", "Strong anisotropy and bedding-plane slip", "Spent-shale leachate contamination", "Thermal expansion and subsidence during in-situ retorting"]
+  },
+  "occurrences": ["Green River Formation, USA", "Estonia (Kukersite)", "Fushun, China", "Julia Creek, Australia", "Kimmeridge Clay, UK"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

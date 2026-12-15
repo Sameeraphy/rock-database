@@ -1,0 +1,45 @@
+{
+  "id": "potash-sylvinite",
+  "name": "Potash (sylvinite)",
+  "aliases": ["Sylvinite", "Potash ore", "Carnallitite (related)"],
+  "class": "sedimentary",
+  "subclass": "evaporite",
+  "formation": {
+    "process": "Late-stage evaporation of seawater precipitating potassium and magnesium salts after halite",
+    "environment": "Highly restricted evaporite basins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Halite", "percent_min": 30, "percent_max": 70 },
+      { "mineral": "Sylvite (KCl)", "percent_min": 20, "percent_max": 60 }
+    ],
+    "accessory_minerals": ["Carnallite", "Kieserite", "Clay", "Anhydrite", "Insolubles"],
+    "chemistry_note": "Intimate halite-sylvite mixture; strongly water soluble"
+  },
+  "texture": {
+    "description": "Coarse crystalline intergrowth of red/pink sylvite and clear halite",
+    "grain_size": "mm to cm",
+    "fabric": "Banded to massive",
+    "colour": "Red, pink, orange, white"
+  },
+  "physical": {
+    "density": { "min": 1950, "max": 2150, "unit": "kg/m3" },
+    "porosity": { "min": 0.1, "max": 3, "unit": "%" },
+    "mohs_hardness": { "min": 2, "max": 2.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 15, "max": 45, "unit": "MPa", "note": "Uncertain; limited data, strongly time dependent" },
+    "tensile_strength": { "min": 0.5, "max": 3, "unit": "MPa" },
+    "youngs_modulus": { "min": 10, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R3",
+    "weathering_behaviour": "Highly soluble and hygroscopic; no surface persistence",
+    "discontinuities": "Clay seams and bedding partings",
+    "engineering_uses": ["Fertiliser (potassium)", "Chemical feedstock"],
+    "hazards": ["Creep and room closure in mines", "Water inflow and flooding (very soluble)", "Gas outbursts and rockbursts", "Roof instability on clay seams", "Corrosive brine"]
+  },
+  "occurrences": ["Saskatchewan, Canada", "Solikamsk, Russia", "Belarus (Starobin)", "Carlsbad, New Mexico", "Zechstein, Germany"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

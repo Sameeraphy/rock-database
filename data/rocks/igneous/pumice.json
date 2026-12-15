@@ -1,0 +1,97 @@
+{
+  "id": "pumice",
+  "name": "Pumice",
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic, vesicular)",
+  "formation": {
+    "process": "Explosive eruption and rapid degassing of viscous magma",
+    "environment": "Explosive volcanic eruptions; pyroclastic deposits"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Volcanic glass",
+        "percent_min": 80,
+        "percent_max": 100
+      }
+    ],
+    "accessory_minerals": [
+      "Feldspar microphenocrysts",
+      "Pyroxene"
+    ],
+    "chemistry_note": "Typically rhyolitic to dacitic; highly vesicular"
+  },
+  "texture": {
+    "description": "Highly vesicular glassy foam",
+    "grain_size": "Variable",
+    "fabric": "Massive, vesicular",
+    "colour": "White, cream, grey"
+  },
+  "physical": {
+    "density": {
+      "min": 300,
+      "max": 1000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 50,
+      "max": 90,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 0.5,
+      "max": 10,
+      "unit": "MPa",
+      "note": "Extremely variable; values only indicative; strengths often too low to be measured by standard tests."
+    },
+    "tensile_strength": {
+      "min": 0.05,
+      "max": 1,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 0.2,
+      "max": 5,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R1",
+    "weathering_behaviour": "Alters to clay; friable",
+    "discontinuities": "Poorly consolidated; no regular joints",
+    "engineering_uses": [
+      "Lightweight aggregate",
+      "Abrasive",
+      "Pozzolanic cement additive"
+    ],
+    "hazards": [
+      "Collapse upon loading (crushing)",
+      "Floating rafts",
+      "Very variable strength"
+    ]
+  },
+  "occurrences": [
+    "Lipari, Italy",
+    "Santorini, Greece",
+    "Taupo, NZ"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

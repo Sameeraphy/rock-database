@@ -1,0 +1,101 @@
+{
+  "id": "pitchstone",
+  "name": "Pitchstone",
+  "class": "igneous",
+  "subclass": "volcanic (glassy)",
+  "formation": {
+    "process": "Rapid cooling of hydrated felsic magma",
+    "environment": "Dykes, sills and lava margins"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Volcanic glass",
+        "percent_min": 70,
+        "percent_max": 95
+      },
+      {
+        "mineral": "Feldspar phenocrysts",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Quartz",
+      "Magnetite",
+      "Microlites"
+    ],
+    "chemistry_note": "Hydrated rhyolitic/dacitic glass (typically 4-10 wt% water)"
+  },
+  "texture": {
+    "description": "Glassy with resinous lustre; conchoidal fracture",
+    "grain_size": "Amorphous with microlites",
+    "fabric": "Massive",
+    "colour": "Green, brown, black, grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2200,
+      "max": 2450,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 4,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 40,
+      "max": 170,
+      "unit": "MPa",
+      "note": "Limited data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 4,
+      "max": 12,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 25,
+      "max": 60,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Devitrifies and hydrates over time",
+    "discontinuities": "Perlitic cracks, flow banding",
+    "engineering_uses": [
+      "Decorative stone",
+      "Aggregate"
+    ],
+    "hazards": [
+      "Brittle failure",
+      "Weakened by devitrification"
+    ]
+  },
+  "occurrences": [
+    "Arran, Scotland",
+    "Eigg, Scotland",
+    "Iceland"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

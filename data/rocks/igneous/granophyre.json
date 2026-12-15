@@ -1,0 +1,100 @@
+{
+  "id": "granophyre",
+  "name": "Granophyre",
+  "class": "igneous",
+  "subclass": "hypabyssal (felsic)",
+  "formation": {
+    "process": "Shallow crystallisation of felsic melt",
+    "environment": "Shallow intrusions, roofs of layered intrusions"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz-alkali feldspar graphic intergrowth",
+        "percent_min": 50,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Biotite",
+      "Hornblende",
+      "Magnetite"
+    ],
+    "chemistry_note": "Granitic composition (SiO2 ~65-75 wt%)"
+  },
+  "texture": {
+    "description": "Granophyric: micrographic quartz-feldspar intergrowth",
+    "grain_size": "Fine to medium",
+    "fabric": "Massive",
+    "colour": "Pink, red, grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2550,
+      "max": 2700,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 250,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 22,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 75,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Similar to granite; resistant",
+    "discontinuities": "Jointed",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone"
+    ],
+    "hazards": [
+      "Rockburst at depth",
+      "Weathered zones weak"
+    ]
+  },
+  "occurrences": [
+    "Skye, Scotland",
+    "Skaergaard, Greenland",
+    "Sudbury, Canada"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

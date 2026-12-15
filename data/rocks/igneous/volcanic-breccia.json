@@ -1,0 +1,111 @@
+{
+  "id": "volcanic-breccia",
+  "name": "Volcanic breccia",
+  "aliases": [
+    "Agglomerate"
+  ],
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic/epiclastic)",
+  "formation": {
+    "process": "Accumulation of angular volcanic fragments",
+    "environment": "Vent zones, lahar and flow margins"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Volcanic lithic clasts",
+        "percent_min": 30,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Ash/glass matrix",
+        "percent_min": 10,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Crystals",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Clay",
+      "Zeolites",
+      "Hematite"
+    ],
+    "chemistry_note": "Variable; composition follows source lavas"
+  },
+  "texture": {
+    "description": "Clastic: angular fragments in ash or cement",
+    "grain_size": "Coarse (>2 mm)",
+    "fabric": "Chaotic, massive",
+    "colour": "Red, grey, brown, multicolour"
+  },
+  "physical": {
+    "density": {
+      "min": 1800,
+      "max": 2700,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 2,
+      "max": 30,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 3,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 150,
+      "unit": "MPa",
+      "note": "Highly heterogeneous; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 12,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 5,
+      "max": 45,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Variable cement; matrix weathers first",
+    "discontinuities": "Irregular; clast-matrix contacts",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone (local)",
+      "Foundations"
+    ],
+    "hazards": [
+      "Heterogeneity",
+      "Rock mass instability",
+      "Weak matrix"
+    ]
+  },
+  "occurrences": [
+    "Hawaii",
+    "Indonesian volcanoes",
+    "Italian volcanoes"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "ignimbrite",
+  "name": "Ignimbrite",
+  "aliases": [
+    "Ash-flow tuff"
+  ],
+  "class": "igneous",
+  "subclass": "volcanic (pyroclastic)",
+  "formation": {
+    "process": "Deposition from pyroclastic density currents",
+    "environment": "Calderas, ignimbrite plateaus"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Pumice and glass shards",
+        "percent_min": 30,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Crystals",
+        "percent_min": 5,
+        "percent_max": 35
+      },
+      {
+        "mineral": "Lithic fragments",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Zircon",
+      "Zeolites"
+    ],
+    "chemistry_note": "Dacitic to rhyolitic"
+  },
+  "texture": {
+    "description": "Pyroclastic: ash matrix with pumice and crystals",
+    "grain_size": "Ash to lapilli",
+    "fabric": "Massive; welded zones eutaxitic",
+    "colour": "White to pink to grey"
+  },
+  "physical": {
+    "density": {
+      "min": 1100,
+      "max": 2500,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 5,
+      "max": 55,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 3,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 2,
+      "max": 120,
+      "unit": "MPa",
+      "note": "Strength varies with welding; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 0.2,
+      "max": 10,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 1,
+      "max": 30,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Non-welded zones weather quickly",
+    "discontinuities": "Columnar joints in densely welded zones",
+    "engineering_uses": [
+      "Building stone",
+      "Aggregate",
+      "Excavated structures"
+    ],
+    "hazards": [
+      "Slaking in non-welded zones",
+      "Variable properties",
+      "Rapid erosion"
+    ]
+  },
+  "occurrences": [
+    "Central Andes",
+    "Taupo Volcanic Zone, NZ",
+    "Cappadocia, Turkey"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

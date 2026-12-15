@@ -1,0 +1,46 @@
+{
+  "id": "dolostone",
+  "name": "Dolostone",
+  "aliases": ["Dolomite rock", "Dolomitic limestone (when partly dolomitised)"],
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Replacement of calcium carbonate by dolomite (early or late diagenetic dolomitisation) or direct precipitation",
+    "environment": "Evaporitic tidal flats, sabkhas, restricted lagoons, burial-diagenetic settings",
+    "protolith": "Limestone"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Dolomite", "percent_min": 50, "percent_max": 100 },
+      { "mineral": "Calcite", "percent_min": 0, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Quartz", "Chert", "Anhydrite", "Pyrite", "Clay minerals"],
+    "chemistry_note": "CaMg(CO3)2; reacts only weakly with cold dilute HCl unless powdered"
+  },
+  "texture": {
+    "description": "Sucrosic to microcrystalline, often vuggy or porous",
+    "grain_size": "Micro- to coarse crystalline",
+    "fabric": "Bedded or massive, fabric-destructive replacement",
+    "colour": "Grey, buff, tan, white"
+  },
+  "physical": {
+    "density": { "min": 2300, "max": 2900, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 30, "unit": "%" },
+    "mohs_hardness": { "min": 3.5, "max": 4, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 40, "max": 300, "unit": "MPa" },
+    "tensile_strength": { "min": 4, "max": 25, "unit": "MPa" },
+    "youngs_modulus": { "min": 20, "max": 90, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Less soluble than limestone but still karstifies slowly; may weather to dolomite sand",
+    "discontinuities": "Bedding, closely spaced joints, vugs and solution features",
+    "engineering_uses": ["Aggregate", "Dimension stone", "Flux and refractories", "Hydrocarbon and groundwater reservoir"],
+    "hazards": ["Karst and sinkholes (less than limestone)", "Voids and vugs", "Groundwater inflow in tunnels"]
+  },
+  "occurrences": ["Dolomites, Italy", "Magnesian Limestone, England", "Arab Formation, Middle East"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

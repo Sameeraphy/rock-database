@@ -1,0 +1,44 @@
+{
+  "id": "gypsum-rock",
+  "name": "Gypsum rock",
+  "aliases": ["Rock gypsum", "Alabaster (fine-grained variety)"],
+  "class": "sedimentary",
+  "subclass": "evaporite",
+  "formation": {
+    "process": "Evaporation of saline water, precipitating gypsum; may form from hydration of anhydrite",
+    "environment": "Sabkhas, restricted lagoons, evaporating basins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Gypsum (CaSO4.2H2O)", "percent_min": 80, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Anhydrite", "Clay", "Dolomite", "Calcite", "Halite", "Sulphur"],
+    "chemistry_note": "Hydrated calcium sulphate; solubility about 2 g/L in water"
+  },
+  "texture": {
+    "description": "Soft, granular to massive or fibrous (satin spar) rock",
+    "grain_size": "Fine to coarse crystalline",
+    "fabric": "Massive, laminated, nodular",
+    "colour": "White, grey, pinkish, translucent"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2400, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 15, "unit": "%" },
+    "mohs_hardness": { "min": 1.5, "max": 2, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 5, "max": 40, "unit": "MPa" },
+    "tensile_strength": { "min": 1, "max": 5, "unit": "MPa" },
+    "youngs_modulus": { "min": 5, "max": 30, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Dissolves in groundwater; strength decreases on saturation",
+    "discontinuities": "Bedding, joints, dissolution cavities",
+    "engineering_uses": ["Plaster and plasterboard feedstock", "Cement retarder", "Agricultural gypsum"],
+    "hazards": ["Dissolution, karst and sinkholes", "Sulphate attack on concrete", "Ground subsidence", "Dissolution at dam foundations", "Volume change on hydration/dehydration (anhydrite-gypsum)"]
+  },
+  "occurrences": ["Paris Basin, France", "Permian gypsum, northern England", "White Sands, New Mexico", "Zechstein, Germany"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

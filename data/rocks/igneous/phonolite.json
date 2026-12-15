@@ -1,0 +1,115 @@
+{
+  "id": "phonolite",
+  "name": "Phonolite",
+  "aliases": [
+    "Clinkstone"
+  ],
+  "class": "igneous",
+  "subclass": "volcanic (alkaline)",
+  "formation": {
+    "process": "Eruption of silica-undersaturated alkaline lava",
+    "environment": "Continental rifts, ocean islands"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Alkali feldspar (sanidine)",
+        "percent_min": 50,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Nepheline",
+        "percent_min": 10,
+        "percent_max": 35
+      },
+      {
+        "mineral": "Aegirine/clinopyroxene",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Glass/groundmass",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Sodalite",
+      "Titanite",
+      "Apatite",
+      "Zeolites"
+    ],
+    "chemistry_note": "SiO2 ~51-62 wt%; alkali-rich"
+  },
+  "texture": {
+    "description": "Aphanitic, porphyritic; platy flow jointing",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Fissile; rings when struck ('clinkstone')",
+    "colour": "Grey to green-grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2400,
+      "max": 2650,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 60,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Limited data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 15,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 20,
+      "max": 60,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Zeolitisation and clay alteration over time",
+    "discontinuities": "Platy and columnar joints",
+    "engineering_uses": [
+      "Aggregate",
+      "Roofing slate (local)"
+    ],
+    "hazards": [
+      "Weathering of nepheline weakens rock",
+      "Rock slope instability in columnar masses"
+    ]
+  },
+  "occurrences": [
+    "Devils Tower, USA",
+    "Hegau, Germany",
+    "East African Rift"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

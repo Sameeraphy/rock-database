@@ -1,0 +1,113 @@
+{
+  "id": "kimberlite",
+  "name": "Kimberlite",
+  "class": "igneous",
+  "subclass": "volcanic / hypabyssal (ultramafic)",
+  "formation": {
+    "process": "Explosive emplacement of volatile-rich ultramafic magma from mantle depths",
+    "environment": "Diatremes, pipes and dykes in cratons"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Serpentine",
+        "percent_min": 20,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 10,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Calcite",
+        "percent_min": 0,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Phlogopite",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Ilmenite",
+      "Chromite",
+      "Diopside",
+      "Diamond"
+    ],
+    "chemistry_note": "Ultramafic, volatile-rich; CO2 and H2O-bearing, contains mantle xenoliths"
+  },
+  "texture": {
+    "description": "Porphyritic to brecciated (macrocrysts in fine matrix)",
+    "grain_size": "Variable: fine matrix with coarse xenocrysts",
+    "fabric": "Massive, brecciated, pyroclastic",
+    "colour": "Blue-grey (fresh) to yellow (weathered, 'yellow ground')"
+  },
+  "physical": {
+    "density": {
+      "min": 2200,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 15,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 20,
+      "max": 150,
+      "unit": "MPa",
+      "note": "Highly variable between fresh and weathered kimberlite; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 2,
+      "max": 10,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 10,
+      "max": 50,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Weathers quickly to clay (yellow ground), slaking and swelling",
+    "discontinuities": "Irregular pipe contacts, internal breccias",
+    "engineering_uses": [
+      "Diamond mining host"
+    ],
+    "hazards": [
+      "Slaking and swelling of clay-altered kimberlite",
+      "Pit slope instability at pipe contacts",
+      "Water ingress"
+    ]
+  },
+  "occurrences": [
+    "Kimberley, South Africa",
+    "Ekati, Canada",
+    "Mir, Russia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

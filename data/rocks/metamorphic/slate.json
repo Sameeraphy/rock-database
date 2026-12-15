@@ -1,0 +1,116 @@
+{
+  "id": "slate",
+  "name": "Slate",
+  "aliases": [
+    "Roofing slate"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Low-grade regional metamorphism with tectonic compression forming slaty cleavage",
+    "environment": "Convergent margins, fold-and-thrust belts",
+    "protolith": "Mudstone, shale, siltstone",
+    "metamorphic_grade": "Low (greenschist, chlorite zone)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Muscovite / illite / sericite",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Chlorite",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Pyrite",
+      "Graphite",
+      "Hematite",
+      "Calcite"
+    ]
+  },
+  "texture": {
+    "description": "Very fine-grained rock with closely spaced planar slaty cleavage allowing splitting into thin sheets",
+    "grain_size": "Very fine (<0.05 mm)",
+    "fabric": "Slaty cleavage, strongly anisotropic",
+    "colour": "Grey, dark grey, green, purple, red"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 3,
+      "max": 4,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 30,
+      "max": 200,
+      "unit": "MPa",
+      "note": "Wide ranges because of cleavage orientation and pyrite/carbonaceous content. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 3,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 15,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Generally durable; pyrite-bearing varieties oxidise and stain or degrade; cleavage opens by frost action",
+    "discontinuities": "Penetrative cleavage planes dominate; bedding may be at a different orientation to cleavage",
+    "engineering_uses": [
+      "Roofing slate",
+      "Flooring and cladding",
+      "Billiard tables",
+      "Aggregate (low grade)"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Pyrite oxidation, acid drainage",
+      "Strength and deformability anisotropy",
+      "Time-dependent deformation in tunnels where graphitic"
+    ]
+  },
+  "occurrences": [
+    "Wales (UK)",
+    "Appalachians (USA)",
+    "Galicia (Spain)",
+    "Portugal"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

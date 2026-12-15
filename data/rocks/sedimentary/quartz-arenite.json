@@ -1,0 +1,44 @@
+{
+  "id": "quartz-arenite",
+  "name": "Quartz arenite",
+  "aliases": ["Orthoquartzite (sedimentary)", "Quartzose sandstone"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Extensive weathering and reworking produce mature quartz sand, cemented by quartz overgrowths",
+    "environment": "Beaches, shallow marine shelves, aeolian dunes, stable cratonic basins"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 95, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Zircon", "Tourmaline", "Rutile", "Feldspar", "Clay"],
+    "chemistry_note": "SiO2 typically >95%; silica cement, so often very hard and brittle"
+  },
+  "texture": {
+    "description": "Well-sorted, well-rounded quartz grains with silica overgrowth cement",
+    "grain_size": "Fine to coarse sand (0.06-2 mm)",
+    "fabric": "Cross-bedded or massive",
+    "colour": "White, cream, grey, pink, red-brown"
+  },
+  "physical": {
+    "density": { "min": 2450, "max": 2680, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 15, "unit": "%" },
+    "mohs_hardness": { "min": 7, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 60, "max": 350, "unit": "MPa", "note": "Very strong where quartz-cemented; weakly cemented types are far weaker" },
+    "tensile_strength": { "min": 5, "max": 25, "unit": "MPa" },
+    "youngs_modulus": { "min": 15, "max": 70, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.08, "max": 0.25, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Highly resistant to chemical weathering",
+    "discontinuities": "Widely spaced bedding and blocky joints",
+    "engineering_uses": ["Aggregate and ballast", "Silica for glass and ferrosilicon", "Dimension stone", "Foundations"],
+    "hazards": ["Silicosis from respirable quartz dust", "Very abrasive: rapid tool and cutter wear in tunnelling", "Brittle failure and rockburst in deep excavations"]
+  },
+  "occurrences": ["St Peter Sandstone, USA", "Cambrian Potsdam Sandstone", "Roraima Formation, Venezuela/Brazil"],
+  "references": ["Pettijohn, Potter & Siever (1987) Sand and Sandstone", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "peridotite",
+  "name": "Peridotite",
+  "class": "igneous",
+  "subclass": "plutonic (ultramafic)",
+  "formation": {
+    "process": "Mantle melting residue or cumulate from ultramafic magma",
+    "environment": "Upper mantle, ophiolites, layered intrusions"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Olivine",
+        "percent_min": 40,
+        "percent_max": 100
+      },
+      {
+        "mineral": "Orthopyroxene",
+        "percent_min": 0,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 0,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Chromite",
+      "Spinel",
+      "Garnet",
+      "Magnetite"
+    ],
+    "chemistry_note": "SiO2 <45 wt%; MgO-rich"
+  },
+  "texture": {
+    "description": "Phaneritic, granular to cumulate",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive, sometimes foliated",
+    "colour": "Dark green to black; olive"
+  },
+  "physical": {
+    "density": {
+      "min": 3000,
+      "max": 3350,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Strength strongly reduced by serpentinisation; use wide range."
+    },
+    "tensile_strength": {
+      "min": 6,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 50,
+      "max": 130,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Serpentinised readily; serpentinised rock is much weaker",
+    "discontinuities": "Serpentinised shear zones; slickensided surfaces",
+    "engineering_uses": [
+      "Refractory material",
+      "Crushed aggregate",
+      "Source of Ni, Cr, PGE ores"
+    ],
+    "hazards": [
+      "Asbestiform serpentine/chrysotile",
+      "Swelling and slaking of serpentinite",
+      "Ni-rich soils"
+    ]
+  },
+  "occurrences": [
+    "Oman ophiolite",
+    "Ronda, Spain",
+    "Bushveld, South Africa"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "schist",
+  "name": "Schist",
+  "aliases": [
+    "Crystalline schist"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "General term for medium- to high-grade metamorphic rocks with well-developed schistosity from platy or elongate minerals",
+    "environment": "Regional metamorphic belts at all scales",
+    "protolith": "Pelites, mafic volcanics, impure sandstones",
+    "metamorphic_grade": "Low to high"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Platy minerals (mica, chlorite, talc, graphite)",
+        "percent_min": 30,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 10,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Feldspar / amphibole",
+        "percent_min": 0,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Staurolite",
+      "Kyanite",
+      "Epidote",
+      "Tourmaline"
+    ]
+  },
+  "texture": {
+    "description": "Medium- to coarse-grained rock that splits readily along schistosity; the group name covers varieties named by dominant mineral",
+    "grain_size": "Medium to coarse (>1 mm visible)",
+    "fabric": "Schistose, anisotropic",
+    "colour": "Variable: silver, green, brown, black"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 3000,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 4,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 15,
+      "max": 150,
+      "unit": "MPa",
+      "note": "General record; see specific schist records for mineral-defined varieties. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 15,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 10,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Variable; platy-mineral-rich types weather to weak soil, quartz-rich types more durable",
+    "discontinuities": "Pervasive schistosity with persistent planes of low shear strength; folding and shear zones common",
+    "engineering_uses": [
+      "Foundations (sound varieties)",
+      "Fill",
+      "Dimension stone (locally)"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Pronounced anisotropy",
+      "Squeezing in weak, talc- or graphite-rich types",
+      "Differential weathering"
+    ]
+  },
+  "occurrences": [
+    "Alps",
+    "Appalachians",
+    "Scandinavian Caledonides",
+    "Himalaya"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

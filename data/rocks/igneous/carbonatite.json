@@ -1,0 +1,115 @@
+{
+  "id": "carbonatite",
+  "name": "Carbonatite",
+  "class": "igneous",
+  "subclass": "plutonic / extrusive (carbonatite)",
+  "formation": {
+    "process": "Crystallisation of carbonate-rich mantle-derived melt",
+    "environment": "Continental rifts, alkaline complexes, ring dykes"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Calcite",
+        "percent_min": 30,
+        "percent_max": 95
+      },
+      {
+        "mineral": "Dolomite",
+        "percent_min": 0,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Ankerite",
+        "percent_min": 0,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Apatite",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Pyrochlore",
+      "Phlogopite",
+      "Fluorite",
+      "Monazite"
+    ],
+    "chemistry_note": "Contains >50% carbonate minerals and <20 wt% SiO2"
+  },
+  "texture": {
+    "description": "Granular to porphyritic; sometimes banded",
+    "grain_size": "Medium to coarse",
+    "fabric": "Massive to banded",
+    "colour": "White, grey, brown"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 3,
+      "max": 4,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 30,
+      "max": 150,
+      "unit": "MPa",
+      "note": "Highly variable; wide ranges with limited data."
+    },
+    "tensile_strength": {
+      "min": 3,
+      "max": 12,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.2,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Carbonate dissolves in acidic water; karstic features possible",
+    "discontinuities": "Irregular intrusive contacts, brecciation, veining",
+    "engineering_uses": [
+      "Phosphate, rare earth and niobium ore",
+      "Agricultural lime",
+      "Cement feedstock"
+    ],
+    "hazards": [
+      "Dissolution and cavities",
+      "Radioactive thorium minerals",
+      "Weak altered zones"
+    ]
+  },
+  "occurrences": [
+    "Oldoinyo Lengai, Tanzania",
+    "Mountain Pass, USA",
+    "Phalaborwa, South Africa"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

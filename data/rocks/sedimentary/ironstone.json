@@ -1,0 +1,46 @@
+{
+  "id": "ironstone",
+  "name": "Ironstone",
+  "aliases": ["Oolitic ironstone", "Clay ironstone", "Siderite concretions (related)"],
+  "class": "sedimentary",
+  "subclass": "chemical (iron-rich)",
+  "formation": {
+    "process": "Iron-rich sediments accumulating in condensed sequences, or diagenetic siderite precipitation in mudrocks",
+    "environment": "Shallow marine shelves (Phanerozoic oolitic ironstones), swampy coal-measure mudrocks (clay ironstone)"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Goethite / hematite", "percent_min": 10, "percent_max": 60 },
+      { "mineral": "Siderite", "percent_min": 0, "percent_max": 60 },
+      { "mineral": "Chamosite (iron clay)", "percent_min": 0, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Calcite", "Quartz", "Phosphate", "Pyrite"],
+    "chemistry_note": "Typically >15% Fe; composition varies widely by type"
+  },
+  "texture": {
+    "description": "Oolitic or nodular, dense iron-rich rock",
+    "grain_size": "Fine; ooids 0.2-2 mm",
+    "fabric": "Bedded, oolitic or concretionary",
+    "colour": "Brown, red-brown, dark grey-green"
+  },
+  "physical": {
+    "density": { "min": 2800, "max": 3800, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 20, "unit": "%" },
+    "mohs_hardness": { "min": 3.5, "max": 6, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 30, "max": 200, "unit": "MPa", "note": "Uncertain; wide range for varied ironstone types" },
+    "tensile_strength": { "min": 3, "max": 18, "unit": "MPa" },
+    "youngs_modulus": { "min": 15, "max": 80, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Oxidises and leaches; siderite converts to iron oxides",
+    "discontinuities": "Bedding and joints, often thin beds within mudrock",
+    "engineering_uses": ["Low-grade iron ore (historic, e.g. Northampton Sand, Cleveland)", "Building stone (local)", "Aggregate"],
+    "hazards": ["Acid and iron-rich drainage", "Weak interbeds with mudrock", "Abrasion of tools", "Variable strength with weathering"]
+  },
+  "occurrences": ["Cleveland Ironstone, UK", "Northampton Sand Ironstone, UK", "Minette ores, Lorraine", "Clinton Formation, USA"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

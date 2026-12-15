@@ -1,0 +1,45 @@
+{
+  "id": "radiolarite",
+  "name": "Radiolarite",
+  "aliases": ["Radiolarian chert", "Ribbon chert (bedded variety)"],
+  "class": "sedimentary",
+  "subclass": "siliceous",
+  "formation": {
+    "process": "Accumulation of radiolarian tests (opaline silica) as ooze, recrystallised during diagenesis to quartz",
+    "environment": "Deep oceanic basins below the carbonate compensation depth, upwelling zones"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Microcrystalline quartz (recrystallised radiolarian tests)", "percent_min": 70, "percent_max": 99 },
+      { "mineral": "Clay minerals", "percent_min": 1, "percent_max": 25 }
+    ],
+    "accessory_minerals": ["Hematite", "Manganese oxides", "Calcite", "Pyrite", "Organic matter"],
+    "chemistry_note": "SiO2 typically >90%"
+  },
+  "texture": {
+    "description": "Dense, hard, microcrystalline siliceous rock with ghost radiolarian tests visible in thin section",
+    "grain_size": "Cryptocrystalline; radiolaria 50-300 microns",
+    "fabric": "Rhythmically bedded (cm-scale chert beds with shale partings)",
+    "colour": "Red, brown, green, grey, black"
+  },
+  "physical": {
+    "density": { "min": 2300, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 0.5, "max": 15, "unit": "%" },
+    "mohs_hardness": { "min": 6, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 80, "max": 350, "unit": "MPa" },
+    "tensile_strength": { "min": 6, "max": 25, "unit": "MPa" },
+    "youngs_modulus": { "min": 25, "max": 85, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.28, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Highly resistant; shale partings weather more easily",
+    "discontinuities": "Closely spaced bedding with thin shale partings, intense folding and fracturing",
+    "engineering_uses": ["Aggregate and ballast", "Road metal", "Armourstone"],
+    "hazards": ["Alkali-silica reactivity in concrete", "Extreme abrasiveness", "Silica dust", "Tectonic fracturing, shale-parting slip"]
+  },
+  "occurrences": ["Alpine ophiolite sequences (Italy, Switzerland)", "Franciscan Complex, California", "Japan accretionary complexes", "Troodos, Cyprus"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

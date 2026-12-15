@@ -1,0 +1,44 @@
+{
+  "id": "tufa",
+  "name": "Tufa",
+  "aliases": ["Calcareous tufa", "Freshwater tufa"],
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Precipitation of calcite from cool, ambient-temperature spring and river water, often encrusting plants and microbes",
+    "environment": "Karst springs, streams, lake margins, waterfalls"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite", "percent_min": 90, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Clay", "Organic matter", "Iron oxides", "Detrital quartz"],
+    "chemistry_note": "Low-Mg calcite; contains moulds of plant material"
+  },
+  "texture": {
+    "description": "Highly porous, spongy, light, encrusting carbonate with plant moulds",
+    "grain_size": "Micrite to microsparite",
+    "fabric": "Irregular, cavernous, poorly bedded",
+    "colour": "White, cream, grey, brown"
+  },
+  "physical": {
+    "density": { "min": 1200, "max": 2400, "unit": "kg/m3" },
+    "porosity": { "min": 10, "max": 60, "unit": "%" },
+    "mohs_hardness": { "min": 2.5, "max": 3.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 1, "max": 50, "unit": "MPa", "note": "Uncertain; very variable with porosity and diagenesis" },
+    "tensile_strength": { "min": 0.2, "max": 5, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.5, "max": 25, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Dissolves in acid water, friable surface; good thermal and sound insulation",
+    "discontinuities": "Irregular cavities and weakly defined bedding",
+    "engineering_uses": ["Lightweight building block (historic)", "Garden and rockery stone", "Facing stone"],
+    "hazards": ["Variable strength and hidden cavities", "Dissolution", "Frost damage"]
+  },
+  "occurrences": ["Plitvice Lakes, Croatia", "Matlock, Derbyshire", "Mono Lake, California", "Krka waterfalls, Croatia"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

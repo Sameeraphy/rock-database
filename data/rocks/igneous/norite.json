@@ -1,0 +1,112 @@
+{
+  "id": "norite",
+  "name": "Norite",
+  "class": "igneous",
+  "subclass": "plutonic (mafic)",
+  "formation": {
+    "process": "Crystallisation of basaltic magma with orthopyroxene",
+    "environment": "Layered intrusions, impact melt sheets"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 35,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Orthopyroxene",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 0,
+        "percent_max": 10
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 0,
+        "percent_max": 10
+      }
+    ],
+    "accessory_minerals": [
+      "Ilmenite",
+      "Magnetite",
+      "Apatite",
+      "Sulphides"
+    ],
+    "chemistry_note": "Gabbro variety where orthopyroxene dominates over clinopyroxene"
+  },
+  "texture": {
+    "description": "Phaneritic, granular",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive; may be layered",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2800,
+      "max": 3100,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 150,
+      "max": 300,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 10,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 60,
+      "max": 110,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Highly resistant; slow alteration",
+    "discontinuities": "Widely spaced joints; layering",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Sulphide-related acid drainage",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Sudbury, Canada",
+    "Bushveld, South Africa",
+    "Bjerkreim-Sokndal, Norway"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

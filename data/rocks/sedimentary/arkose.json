@@ -1,0 +1,46 @@
+{
+  "id": "arkose",
+  "name": "Arkose",
+  "aliases": ["Feldspathic sandstone", "Arkosic arenite"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Rapid burial and cementation of first-cycle feldspar-rich sand with little chemical weathering",
+    "environment": "Alluvial fans, fluvial and rift-basin settings adjacent to granitic or gneissic uplands"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Quartz", "percent_min": 40, "percent_max": 70 },
+      { "mineral": "Feldspar (K-feldspar, plagioclase)", "percent_min": 25, "percent_max": 50 },
+      { "mineral": "Cement/matrix (calcite, silica, iron oxide, clay)", "percent_min": 3, "percent_max": 25 }
+    ],
+    "accessory_minerals": ["Mica", "Rock fragments", "Heavy minerals"],
+    "chemistry_note": "Feldspar >25% of framework grains"
+  },
+  "texture": {
+    "description": "Coarse, angular to subangular, poorly to moderately sorted sandstone",
+    "grain_size": "0.06-2 mm, often coarse",
+    "fabric": "Bedded to massive, cross-bedded",
+    "colour": "Pink, red, buff, grey"
+  },
+  "physical": {
+    "density": { "min": 2300, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 25, "unit": "%" },
+    "mohs_hardness": { "min": 6, "max": 7, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 30, "max": 220, "unit": "MPa" },
+    "tensile_strength": { "min": 3, "max": 20, "unit": "MPa" },
+    "youngs_modulus": { "min": 10, "max": 50, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.1, "max": 0.3, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R5",
+    "weathering_behaviour": "Feldspar alters to clay, weakening rock and producing grus-like debris",
+    "discontinuities": "Bedding, cross-bedding, joints",
+    "engineering_uses": ["Building stone", "Aggregate", "Foundations"],
+    "hazards": ["Feldspar weathering reduces strength", "Variable cementation", "Aquifer / groundwater inflow when porous"]
+  },
+  "occurrences": ["Torridonian Sandstone, Scotland", "Fountain Formation, Colorado", "Triassic rift basins, eastern North America"],
+  "references": ["Pettijohn, Potter & Siever (1987) Sand and Sandstone", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

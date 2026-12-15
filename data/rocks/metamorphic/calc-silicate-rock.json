@@ -1,0 +1,115 @@
+{
+  "id": "calc-silicate-rock",
+  "name": "Calc-silicate Rock",
+  "aliases": [
+    "Calcsilicate",
+    "Erlan"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Regional or contact metamorphism of impure carbonates",
+    "environment": "Orogenic belts, contact aureoles",
+    "protolith": "Impure limestone, marl, calcareous shale",
+    "metamorphic_grade": "Medium to high"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Diopside / tremolite",
+        "percent_min": 10,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Calcite",
+        "percent_min": 0,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Garnet / epidote / wollastonite",
+        "percent_min": 5,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Plagioclase",
+      "Scapolite",
+      "Vesuvianite",
+      "Titanite"
+    ]
+  },
+  "texture": {
+    "description": "Fine to medium-grained, hard, banded or massive rock of Ca-Mg-Al silicates",
+    "grain_size": "Fine to medium",
+    "fabric": "Granoblastic, banded or massive",
+    "colour": "Green, grey, white"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 3200,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 4,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 60,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Highly variable with calcite content."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 100,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Calcite-rich layers dissolve first, giving differential weathering",
+    "discontinuities": "Compositional banding, joints, minor foliation",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations",
+      "Dimension stone"
+    ],
+    "hazards": [
+      "Karst-like voids in calcite layers",
+      "Brittle failure",
+      "Banding-related weakness"
+    ]
+  },
+  "occurrences": [
+    "Alps",
+    "Scandinavia",
+    "Adirondacks",
+    "Himalaya"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

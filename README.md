@@ -36,7 +36,7 @@ python scripts/build_csv.py
 
 ## Current coverage
 
-Granite, basalt, limestone, sandstone, shale, marble, gneiss, quartzite. See the roadmap in [CONTRIBUTING.md](CONTRIBUTING.md).
+113 rock types: 39 igneous, 40 sedimentary, 34 metamorphic, covering the major plutonic, volcanic, pyroclastic, clastic, carbonate, evaporite, organic, foliated, non-foliated and fault rocks. Many more varieties exist, so contributions are welcome. See the roadmap in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Important disclaimer
 

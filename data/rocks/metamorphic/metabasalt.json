@@ -1,0 +1,111 @@
+{
+  "id": "metabasalt",
+  "name": "Metabasalt",
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "Metamorphism of basaltic rock at variable grade, preserving relic igneous features",
+    "environment": "Orogenic belts, subduction zones, ocean-floor hydrothermal systems",
+    "protolith": "Basalt",
+    "metamorphic_grade": "Low to high"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase / albite",
+        "percent_min": 25,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Amphibole / chlorite / epidote",
+        "percent_min": 25,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Pyroxene (relict)",
+        "percent_min": 0,
+        "percent_max": 30
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Titanite",
+      "Quartz",
+      "Calcite"
+    ]
+  },
+  "texture": {
+    "description": "Fine-grained dark rock with relict volcanic textures (vesicles, pillows) and metamorphic minerals",
+    "grain_size": "Fine",
+    "fabric": "Massive to weakly foliated",
+    "colour": "Dark green, grey, black"
+  },
+  "physical": {
+    "density": {
+      "min": 2750,
+      "max": 3100,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 2.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 80,
+      "max": 300,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 8,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 50,
+      "max": 110,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Resistant; chlorite-rich altered zones weaker",
+    "discontinuities": "Joints, pillow and shear boundaries; sheared zones weak",
+    "engineering_uses": [
+      "Aggregate",
+      "Railway ballast",
+      "Foundations",
+      "Armourstone"
+    ],
+    "hazards": [
+      "Shear zones with chlorite/talc",
+      "Abrasive",
+      "Sulfide oxidation locally"
+    ]
+  },
+  "occurrences": [
+    "Archean greenstone belts",
+    "Alps ophiolites",
+    "Newfoundland",
+    "Oman"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

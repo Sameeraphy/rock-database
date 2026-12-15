@@ -1,0 +1,115 @@
+{
+  "id": "tonalite",
+  "name": "Tonalite",
+  "aliases": [
+    "Quartz diorite"
+  ],
+  "class": "igneous",
+  "subclass": "plutonic (felsic)",
+  "formation": {
+    "process": "Crystallisation of calc-alkaline magma at depth",
+    "environment": "Arc batholiths; Archaean TTG terranes"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 50,
+        "percent_max": 80
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 5,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Hornblende",
+        "percent_min": 0,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Titanite",
+      "Apatite",
+      "Zircon",
+      "Epidote"
+    ],
+    "chemistry_note": "SiO2 ~60-70 wt%; alkali feldspar <10% of feldspar"
+  },
+  "texture": {
+    "description": "Phaneritic, equigranular",
+    "grain_size": "Medium to coarse (1-10 mm)",
+    "fabric": "Massive to weakly foliated",
+    "colour": "Light grey with dark mafics"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 230,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 7,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 45,
+      "max": 80,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Similar to granodiorite; biotite/hornblende alter to chlorite",
+    "discontinuities": "Joint sets, local foliation in gneissic varieties",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Rockburst at depth",
+      "Weathered zones weak"
+    ]
+  },
+  "occurrences": [
+    "Adamello massif, Italy",
+    "Peninsular Ranges Batholith, USA",
+    "Archaean cratons"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

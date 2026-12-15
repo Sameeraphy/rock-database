@@ -1,0 +1,110 @@
+{
+  "id": "latite",
+  "name": "Latite",
+  "class": "igneous",
+  "subclass": "volcanic (intermediate alkaline)",
+  "formation": {
+    "process": "Eruption of alkali-rich intermediate lava",
+    "environment": "Post-collisional arcs, continental settings"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 30,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Alkali feldspar",
+        "percent_min": 30,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Pyroxene/biotite/hornblende",
+        "percent_min": 5,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Glass/groundmass",
+        "percent_min": 10,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Apatite"
+    ],
+    "chemistry_note": "SiO2 ~52-63 wt%; volcanic equivalent of monzonite"
+  },
+  "texture": {
+    "description": "Aphanitic to porphyritic",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Massive or flow-banded",
+    "colour": "Grey to brown"
+  },
+  "physical": {
+    "density": {
+      "min": 2300,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 60,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Limited data; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 6,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 25,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Alters moderately; clay formation",
+    "discontinuities": "Cooling joints and flow structures",
+    "engineering_uses": [
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Altered zones",
+      "Variable porosity"
+    ]
+  },
+  "occurrences": [
+    "Latium, Italy",
+    "Absaroka, USA",
+    "Hungary"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

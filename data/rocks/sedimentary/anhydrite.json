@@ -1,0 +1,44 @@
+{
+  "id": "anhydrite",
+  "name": "Anhydrite",
+  "aliases": ["Anhydrite rock"],
+  "class": "sedimentary",
+  "subclass": "evaporite",
+  "formation": {
+    "process": "Precipitation from hypersaline brine or dehydration of gypsum during burial",
+    "environment": "Sabkhas, evaporite basins, deeply buried evaporite sequences"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Anhydrite (CaSO4)", "percent_min": 85, "percent_max": 100 }
+    ],
+    "accessory_minerals": ["Gypsum", "Dolomite", "Halite", "Clay", "Calcite"],
+    "chemistry_note": "Anhydrous calcium sulphate; hydrates to gypsum with about 60% volume increase potential"
+  },
+  "texture": {
+    "description": "Dense, fine to coarsely crystalline, often nodular or laminated",
+    "grain_size": "Fine to coarse crystalline",
+    "fabric": "Massive, banded, nodular (chicken-wire)",
+    "colour": "White, grey, bluish, pinkish"
+  },
+  "physical": {
+    "density": { "min": 2800, "max": 3000, "unit": "kg/m3" },
+    "porosity": { "min": 0.1, "max": 5, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 3.5, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 30, "max": 120, "unit": "MPa" },
+    "tensile_strength": { "min": 3, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 20, "max": 70, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R4",
+    "weathering_behaviour": "Hydrates to gypsum near surface with softening and expansion",
+    "discontinuities": "Bedding, joints, gypsum-filled veins",
+    "engineering_uses": ["Cement retarder", "Sulphur / sulphuric acid feedstock", "Host rock for storage caverns"],
+    "hazards": ["Swelling on hydration to gypsum (tunnel floor heave, e.g. Keuper anhydrite in Swiss/German tunnels)", "Dissolution and karst", "Sulphate attack on concrete", "Creep at depth"]
+  },
+  "occurrences": ["Zechstein, Germany/UK", "Gypsum Keuper, Switzerland and SW Germany", "Persian Gulf sabkhas", "Hith Formation, Middle East"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

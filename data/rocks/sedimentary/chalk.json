@@ -1,0 +1,43 @@
+{
+  "id": "chalk",
+  "name": "Chalk",
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Accumulation of calcareous nannofossil (coccolith) ooze with limited cementation",
+    "environment": "Open, warm shelf seas (Late Cretaceous epicontinental seas)"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite (coccolith debris)", "percent_min": 90, "percent_max": 99 }
+    ],
+    "accessory_minerals": ["Clay minerals", "Quartz", "Flint nodules", "Pyrite", "Glauconite"],
+    "chemistry_note": "Nearly pure low-Mg calcite; reacts with dilute HCl"
+  },
+  "texture": {
+    "description": "Soft, fine-grained, friable, microporous limestone",
+    "grain_size": "Micron-scale coccoliths",
+    "fabric": "Massive to thinly bedded, with flint bands and marl seams",
+    "colour": "White to off-white, pale grey"
+  },
+  "physical": {
+    "density": { "min": 1400, "max": 2500, "unit": "kg/m3", "note": "Dry density; varies with porosity" },
+    "porosity": { "min": 10, "max": 55, "unit": "%" },
+    "mohs_hardness": { "min": 1.5, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 1, "max": 30, "unit": "MPa", "note": "Strongly dependent on dry density and moisture; saturated strength much lower" },
+    "tensile_strength": { "min": 0.2, "max": 3, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.5, "max": 15, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R3",
+    "weathering_behaviour": "Frost susceptible; softens when saturated and degrades to putty chalk when remoulded",
+    "discontinuities": "Closely spaced joints, bedding, flint bands, solution features at top rockhead",
+    "engineering_uses": ["Cement and lime", "Aggregate fill", "Foundations (piles in chalk)", "Aquifer"],
+    "hazards": ["Frost heave and freeze-thaw", "Solution pipes and sinkholes", "Putty chalk formation under dynamic loading", "Cliff recession", "Low pile end-bearing capacity"]
+  },
+  "occurrences": ["White Cliffs of Dover, UK", "Paris Basin, France", "Rugen, Germany", "Danian chalk, North Sea"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

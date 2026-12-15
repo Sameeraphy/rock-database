@@ -1,0 +1,113 @@
+{
+  "id": "gabbro",
+  "name": "Gabbro",
+  "class": "igneous",
+  "subclass": "plutonic (mafic)",
+  "formation": {
+    "process": "Crystallisation of basaltic magma at depth",
+    "environment": "Oceanic crust layer 3, layered intrusions, rift settings"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase (labradorite-bytownite)",
+        "percent_min": 35,
+        "percent_max": 65
+      },
+      {
+        "mineral": "Clinopyroxene",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Olivine",
+        "percent_min": 0,
+        "percent_max": 20
+      },
+      {
+        "mineral": "Orthopyroxene",
+        "percent_min": 0,
+        "percent_max": 15
+      }
+    ],
+    "accessory_minerals": [
+      "Magnetite",
+      "Ilmenite",
+      "Apatite",
+      "Hornblende"
+    ],
+    "chemistry_note": "SiO2 ~45-52 wt%"
+  },
+  "texture": {
+    "description": "Phaneritic, holocrystalline, ophitic to granular",
+    "grain_size": "Medium to coarse (1-10+ mm)",
+    "fabric": "Massive; layering in layered intrusions",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2850,
+      "max": 3100,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.1,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 150,
+      "max": 300,
+      "unit": "MPa"
+    },
+    "tensile_strength": {
+      "min": 10,
+      "max": 25,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 60,
+      "max": 110,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R5-R6",
+    "weathering_behaviour": "Highly resistant; pyroxene alters to amphibole/chlorite, olivine to serpentine",
+    "discontinuities": "Widely spaced joints; igneous layering in layered bodies",
+    "engineering_uses": [
+      "Crushed aggregate",
+      "Dimension stone",
+      "Armourstone",
+      "Foundations"
+    ],
+    "hazards": [
+      "Sulphide-bearing varieties may generate acid drainage",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Skaergaard, Greenland",
+    "Bushveld Complex, South Africa",
+    "Ophiolites (Oman)"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

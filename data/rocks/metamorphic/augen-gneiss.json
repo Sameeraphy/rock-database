@@ -1,0 +1,114 @@
+{
+  "id": "augen-gneiss",
+  "name": "Augen Gneiss",
+  "aliases": [
+    "Eyed gneiss"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "High-grade metamorphism and ductile deformation of coarse-grained granite with feldspar porphyroclasts",
+    "environment": "Orogenic belts, ductile shear zones",
+    "protolith": "Porphyritic granite, coarse-grained granitoid",
+    "metamorphic_grade": "Medium to high"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "K-feldspar augen",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 40
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Muscovite",
+      "Garnet",
+      "Titanite",
+      "Epidote"
+    ]
+  },
+  "texture": {
+    "description": "Gneiss with lens- or eye-shaped feldspar porphyroclasts wrapped by mica-rich foliation",
+    "grain_size": "Coarse augen in medium-grained matrix",
+    "fabric": "Augen, foliated, anisotropic",
+    "colour": "Grey, pink, white and dark"
+  },
+  "physical": {
+    "density": {
+      "min": 2600,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.3,
+      "max": 1.5,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 70,
+      "max": 230,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 18,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 30,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Mica-rich matrix weathers preferentially around augen",
+    "discontinuities": "Foliation wraps augen, giving rough, irregular planes with some interlocking",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate",
+      "Foundations"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Anisotropic strength",
+      "Rockburst at depth"
+    ]
+  },
+  "occurrences": [
+    "Scandinavian Caledonides",
+    "Alps",
+    "Appalachians",
+    "Himalaya"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

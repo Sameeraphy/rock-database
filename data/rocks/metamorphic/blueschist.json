@@ -1,0 +1,111 @@
+{
+  "id": "blueschist",
+  "name": "Blueschist",
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "High-pressure, low-temperature subduction zone metamorphism of mafic rocks",
+    "environment": "Subduction zones, accretionary complexes",
+    "protolith": "Basalt, greywacke",
+    "metamorphic_grade": "High pressure, low temperature"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Glaucophane",
+        "percent_min": 20,
+        "percent_max": 60
+      },
+      {
+        "mineral": "Lawsonite / epidote",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Phengite / chlorite",
+        "percent_min": 5,
+        "percent_max": 25
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Jadeite",
+      "Aragonite",
+      "Titanite",
+      "Rutile"
+    ]
+  },
+  "texture": {
+    "description": "Fine to medium schist with blue amphibole, often well foliated",
+    "grain_size": "Fine to medium",
+    "fabric": "Schistose, anisotropic",
+    "colour": "Blue to blue-grey, grey-green"
+  },
+  "physical": {
+    "density": {
+      "min": 2900,
+      "max": 3300,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 2,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 60,
+      "max": 220,
+      "unit": "MPa",
+      "note": "Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 40,
+      "max": 100,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R5",
+    "weathering_behaviour": "Retrograde alteration and weathering locally degrade; generally moderately resistant",
+    "discontinuities": "Foliation and shear surfaces common in subduction m\u00e9langes",
+    "engineering_uses": [
+      "Research",
+      "Local aggregate"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Occurs in m\u00e9langes with weak serpentinite/shale (slope instability)",
+      "Possible asbestiform amphiboles in associated rocks"
+    ]
+  },
+  "occurrences": [
+    "Franciscan Complex, California",
+    "Sanbagawa belt, Japan",
+    "Alps",
+    "New Caledonia"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

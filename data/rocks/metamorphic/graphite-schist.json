@@ -1,0 +1,115 @@
+{
+  "id": "graphite-schist",
+  "name": "Graphite Schist",
+  "aliases": [
+    "Graphitic schist"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Metamorphism of carbon-rich pelites, converting organic matter to graphite",
+    "environment": "Orogenic belts, black shale terranes",
+    "protolith": "Black shale, carbonaceous mudstone",
+    "metamorphic_grade": "Medium"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Graphite",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Muscovite",
+        "percent_min": 15,
+        "percent_max": 45
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 20,
+        "percent_max": 50
+      }
+    ],
+    "accessory_minerals": [
+      "Pyrite",
+      "Pyrrhotite",
+      "Biotite",
+      "Chlorite"
+    ]
+  },
+  "texture": {
+    "description": "Dark, soft, greasy schist that smudges; low friction foliation planes",
+    "grain_size": "Fine to medium",
+    "fabric": "Schistose, strongly anisotropic",
+    "colour": "Dark grey to black"
+  },
+  "physical": {
+    "density": {
+      "min": 2550,
+      "max": 2850,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 4,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 1.5,
+      "max": 4,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 10,
+      "max": 100,
+      "unit": "MPa",
+      "note": "Strength strongly controlled by graphite content; ranges wide. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 10,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 8,
+      "max": 50,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.35,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R4",
+    "weathering_behaviour": "Weathers readily; sulfides oxidise, giving acidic, weak ground",
+    "discontinuities": "Graphite-lined, very low-friction foliation (residual friction angle ~10-20 degrees)",
+    "engineering_uses": [
+      "Graphite source",
+      "Not favourable as foundation"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Very low frictional strength",
+      "Squeezing and swelling-like deformation in tunnels",
+      "Acid rock drainage from pyrite/pyrrhotite",
+      "Methane in some carbonaceous rocks"
+    ]
+  },
+  "occurrences": [
+    "Alps",
+    "Norway",
+    "Sri Lanka",
+    "Appalachians"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

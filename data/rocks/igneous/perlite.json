@@ -1,0 +1,97 @@
+{
+  "id": "perlite",
+  "name": "Perlite",
+  "class": "igneous",
+  "subclass": "volcanic (hydrated glass)",
+  "formation": {
+    "process": "Hydration of obsidian to concentric cracked glass",
+    "environment": "Rhyolitic glass flows and domes"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Hydrated volcanic glass",
+        "percent_min": 90,
+        "percent_max": 100
+      }
+    ],
+    "accessory_minerals": [
+      "Feldspar",
+      "Quartz",
+      "Biotite"
+    ],
+    "chemistry_note": "Rhyolitic glass with 2-5 wt% water"
+  },
+  "texture": {
+    "description": "Perlitic: concentric 'onion-skin' cracks",
+    "grain_size": "Glassy",
+    "fabric": "Massive, perlitic",
+    "colour": "Grey to light grey"
+  },
+  "physical": {
+    "density": {
+      "min": 1900,
+      "max": 2400,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 2,
+      "max": 20,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5,
+      "max": 5.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 15,
+      "max": 120,
+      "unit": "MPa",
+      "note": "Highly variable; wide ranges."
+    },
+    "tensile_strength": {
+      "min": 1,
+      "max": 10,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 5,
+      "max": 40,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Weathers to clay; fragile",
+    "discontinuities": "Dense perlitic fracturing",
+    "engineering_uses": [
+      "Expanded perlite aggregate",
+      "Insulation",
+      "Horticulture"
+    ],
+    "hazards": [
+      "Fragile, crumbly fracturing",
+      "Variable strength"
+    ]
+  },
+  "occurrences": [
+    "Milos, Greece",
+    "New Mexico, USA",
+    "Hungary"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

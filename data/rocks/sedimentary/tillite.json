@@ -1,0 +1,46 @@
+{
+  "id": "tillite",
+  "name": "Tillite",
+  "aliases": ["Lithified glacial till", "Diamictite (glacial)"],
+  "class": "sedimentary",
+  "subclass": "clastic",
+  "formation": {
+    "process": "Lithification of unsorted glacial debris (till) deposited by ice",
+    "environment": "Glacial and glaciomarine settings; ancient ice ages (e.g. Carboniferous-Permian Gondwana)"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Lithic clasts (varied)", "percent_min": 10, "percent_max": 60 },
+      { "mineral": "Quartz and feldspar sand matrix", "percent_min": 20, "percent_max": 60 },
+      { "mineral": "Clay/silt matrix and cement", "percent_min": 10, "percent_max": 50 }
+    ],
+    "accessory_minerals": ["Mica", "Chlorite", "Calcite cement", "Pyrite"],
+    "chemistry_note": "Composition reflects source terrain; very poorly sorted"
+  },
+  "texture": {
+    "description": "Unsorted clasts of all sizes in fine matrix; clasts may be striated or faceted",
+    "grain_size": "Clay to boulder",
+    "fabric": "Massive, diamictite, dropstones",
+    "colour": "Grey, greenish-grey, brown"
+  },
+  "physical": {
+    "density": { "min": 2200, "max": 2700, "unit": "kg/m3" },
+    "porosity": { "min": 1, "max": 20, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 7, "unit": "Mohs", "note": "Depends on clast and matrix" }
+  },
+  "mechanical": {
+    "ucs": { "min": 5, "max": 150, "unit": "MPa", "note": "Uncertain; heterogeneous, wide range for weak to well-lithified tillite" },
+    "tensile_strength": { "min": 0.5, "max": 12, "unit": "MPa" },
+    "youngs_modulus": { "min": 2, "max": 50, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Matrix weathers preferentially, releasing clasts",
+    "discontinuities": "Few bedding planes; irregular fractures around clasts",
+    "engineering_uses": ["Aggregate (well-lithified)", "Foundations", "Fill"],
+    "hazards": ["Strong heterogeneity and sample bias", "Boulder obstructions in tunnelling and piling", "Weak matrix zones", "Slope instability when weathered"]
+  },
+  "occurrences": ["Dwyka Tillite, South Africa", "Gowganda Formation, Canada", "Port Askaig Tillite, Scotland", "Cryogenian diamictites, Australia/Namibia"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "charnockite",
+  "name": "Charnockite",
+  "aliases": [
+    "Orthopyroxene granite"
+  ],
+  "class": "metamorphic",
+  "subclass": "non-foliated",
+  "formation": {
+    "process": "High-grade (granulite-facies) metamorphism or deep crustal igneous crystallisation of granitic rock",
+    "environment": "Lower crust, Precambrian shields",
+    "protolith": "Granite, granodiorite, tonalite",
+    "metamorphic_grade": "High (granulite facies)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Feldspar",
+        "percent_min": 40,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 10,
+        "percent_max": 35
+      },
+      {
+        "mineral": "Orthopyroxene",
+        "percent_min": 5,
+        "percent_max": 20
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Magnetite",
+      "Zircon",
+      "Biotite",
+      "Apatite"
+    ]
+  },
+  "texture": {
+    "description": "Coarse, dark greenish-grey granitoid containing orthopyroxene; massive to weakly foliated",
+    "grain_size": "Medium to coarse",
+    "fabric": "Granoblastic to granitoid, massive",
+    "colour": "Dark greenish grey, brownish grey"
+  },
+  "physical": {
+    "density": {
+      "min": 2650,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.2,
+      "max": 1,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 6,
+      "max": 7,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 100,
+      "max": 300,
+      "unit": "MPa",
+      "note": "Treat similar to granite; limited dedicated test data."
+    },
+    "tensile_strength": {
+      "min": 7,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 50,
+      "max": 90,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R4-R6",
+    "weathering_behaviour": "Very resistant, deep weathering only in tropical climates",
+    "discontinuities": "Widely spaced orthogonal joints, sheeting joints in places",
+    "engineering_uses": [
+      "Dimension stone",
+      "Aggregate",
+      "Foundations",
+      "Crushed rock"
+    ],
+    "hazards": [
+      "Rockburst possible in deep excavations",
+      "Hard, abrasive; high excavation cost",
+      "Sheeting joints"
+    ]
+  },
+  "occurrences": [
+    "Southern India (Pallavaram)",
+    "Sri Lanka",
+    "Antarctica",
+    "Scandinavia"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

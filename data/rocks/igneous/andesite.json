@@ -1,0 +1,114 @@
+{
+  "id": "andesite",
+  "name": "Andesite",
+  "class": "igneous",
+  "subclass": "volcanic (intermediate)",
+  "formation": {
+    "process": "Eruption and rapid cooling of intermediate lava",
+    "environment": "Subduction-zone volcanic arcs"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Plagioclase",
+        "percent_min": 40,
+        "percent_max": 70
+      },
+      {
+        "mineral": "Pyroxene",
+        "percent_min": 5,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Hornblende",
+        "percent_min": 0,
+        "percent_max": 25
+      },
+      {
+        "mineral": "Glass/groundmass",
+        "percent_min": 10,
+        "percent_max": 50
+      }
+    ],
+    "accessory_minerals": [
+      "Biotite",
+      "Magnetite",
+      "Apatite"
+    ],
+    "chemistry_note": "SiO2 ~57-63 wt%"
+  },
+  "texture": {
+    "description": "Aphanitic to porphyritic; flow banding; vesicular zones",
+    "grain_size": "Fine with phenocrysts",
+    "fabric": "Massive, sometimes flow-banded",
+    "colour": "Grey, brownish grey, purplish"
+  },
+  "physical": {
+    "density": {
+      "min": 2300,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 1,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 5.5,
+      "max": 6.5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 50,
+      "max": 250,
+      "unit": "MPa",
+      "note": "Highly variable with porosity and alteration."
+    },
+    "tensile_strength": {
+      "min": 5,
+      "max": 20,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 20,
+      "max": 70,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.15,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R3-R6",
+    "weathering_behaviour": "Highly variable; hydrothermal alteration and weathering weaken rock",
+    "discontinuities": "Columnar, flow and cooling joints; breccia zones",
+    "engineering_uses": [
+      "Aggregate",
+      "Dimension stone",
+      "Foundations",
+      "Armourstone"
+    ],
+    "hazards": [
+      "Alteration and weak flow-top zones",
+      "Landslides in altered volcanic slopes"
+    ]
+  },
+  "occurrences": [
+    "Andes",
+    "Cascades, USA",
+    "Japan",
+    "Indonesia"
+  ],
+  "references": [
+    "Goodman, R.E. (1989) Introduction to Rock Mechanics",
+    "Hoek, E. & Brown, E.T. (1980) Underground Excavations in Rock",
+    "ISRM Suggested Methods (2007)",
+    "Le Maitre, R.W. (2002) Igneous Rocks: A Classification and Glossary of Terms",
+    "Verify values against local test data"
+  ]
+}

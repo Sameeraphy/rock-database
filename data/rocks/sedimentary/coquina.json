@@ -1,0 +1,45 @@
+{
+  "id": "coquina",
+  "name": "Coquina",
+  "aliases": ["Shell limestone", "Coquinoid limestone"],
+  "class": "sedimentary",
+  "subclass": "carbonate",
+  "formation": {
+    "process": "Accumulation and weak cementation of coarse, sorted shell fragments",
+    "environment": "High-energy beaches, shoals and shallow marine bars"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Calcite (shell fragments)", "percent_min": 60, "percent_max": 100 },
+      { "mineral": "Aragonite", "percent_min": 0, "percent_max": 30 }
+    ],
+    "accessory_minerals": ["Quartz sand", "Clay", "Iron oxides"],
+    "chemistry_note": "Composed mainly of bivalve and gastropod fragments; aragonite converts to calcite with age"
+  },
+  "texture": {
+    "description": "Loosely to moderately cemented mass of shell debris",
+    "grain_size": "Coarse; fragments mm to cm",
+    "fabric": "Grain-supported, poorly cemented, often cross-bedded",
+    "colour": "White, cream, tan, yellowish"
+  },
+  "physical": {
+    "density": { "min": 1700, "max": 2400, "unit": "kg/m3" },
+    "porosity": { "min": 15, "max": 50, "unit": "%" },
+    "mohs_hardness": { "min": 3, "max": 3, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 2, "max": 40, "unit": "MPa", "note": "Uncertain, based on limited data for weakly cemented shell limestones" },
+    "tensile_strength": { "min": 0.3, "max": 4, "unit": "MPa" },
+    "youngs_modulus": { "min": 1, "max": 20, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.15, "max": 0.35, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R3",
+    "weathering_behaviour": "Dissolves and erodes in coastal and acid conditions; friable",
+    "discontinuities": "Cross-bedding, irregular cavities",
+    "engineering_uses": ["Building block (historic, e.g. Castillo de San Marcos)", "Road base and fill", "Lime source"],
+    "hazards": ["Solution cavities", "Erosion and salt weathering", "High permeability and variable strength"]
+  },
+  "occurrences": ["Florida Atlantic coast, USA", "Anastasia Formation, Florida", "Mediterranean Pliocene shell beds"],
+  "references": ["Tucker (2001) Sedimentary Petrology", "Goodman (1989) Introduction to Rock Mechanics", "ISRM Suggested Methods", "Verify values against local test data"]
+}

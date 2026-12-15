@@ -1,0 +1,46 @@
+{
+  "id": "lignite",
+  "name": "Lignite",
+  "aliases": ["Brown coal"],
+  "class": "sedimentary",
+  "subclass": "organic (coal)",
+  "formation": {
+    "process": "Peatification followed by shallow burial compaction and coalification (low rank)",
+    "environment": "Swamps, mires, deltaic and lacustrine peat-forming settings"
+  },
+  "composition": {
+    "major_minerals": [
+      { "mineral": "Huminite (vitrinite precursor) macerals", "percent_min": 50, "percent_max": 90 },
+      { "mineral": "Liptinite macerals", "percent_min": 5, "percent_max": 30 },
+      { "mineral": "Inertinite macerals", "percent_min": 1, "percent_max": 15 }
+    ],
+    "accessory_minerals": ["Clay minerals", "Pyrite", "Quartz", "Calcite"],
+    "chemistry_note": "Organic macerals listed as 'mineral' entries; ~60-75% carbon (daf), high moisture 30-60%, high volatile matter"
+  },
+  "texture": {
+    "description": "Brown, woody, soft, friable coal with visible plant remains",
+    "grain_size": "Not applicable (organic)",
+    "fabric": "Bedded to massive, often with xylites",
+    "colour": "Brown to brownish-black"
+  },
+  "physical": {
+    "density": { "min": 1100, "max": 1500, "unit": "kg/m3" },
+    "porosity": { "min": 10, "max": 40, "unit": "%" },
+    "mohs_hardness": { "min": 1, "max": 2, "unit": "Mohs" }
+  },
+  "mechanical": {
+    "ucs": { "min": 1, "max": 15, "unit": "MPa", "note": "Uncertain; strongly moisture dependent" },
+    "tensile_strength": { "min": 0.1, "max": 1.5, "unit": "MPa" },
+    "youngs_modulus": { "min": 0.2, "max": 3, "unit": "GPa" },
+    "poissons_ratio": { "min": 0.2, "max": 0.4, "unit": "-" }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R0-R2",
+    "weathering_behaviour": "Slakes and disintegrates on drying; oxidises readily",
+    "discontinuities": "Cleat poorly developed; bedding and shrinkage cracks",
+    "engineering_uses": ["Power generation fuel", "Briquettes", "Gasification and chemical feedstock"],
+    "hazards": ["Spontaneous combustion", "Methane and CO2 emission", "Large-scale slope instability in open pits", "Floor heave and squeezing", "Acid mine drainage"]
+  },
+  "occurrences": ["Lusatia and Rhineland, Germany", "Latrobe Valley, Australia", "Texas / North Dakota, USA", "Turkey (Soma)"],
+  "references": ["Goodman (1989) Introduction to Rock Mechanics", "Tucker (2001) Sedimentary Petrology", "ISRM Suggested Methods", "Verify values against local test data"]
+}

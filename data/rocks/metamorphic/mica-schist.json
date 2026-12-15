@@ -1,0 +1,117 @@
+{
+  "id": "mica-schist",
+  "name": "Mica Schist",
+  "aliases": [
+    "Muscovite-biotite schist"
+  ],
+  "class": "metamorphic",
+  "subclass": "foliated",
+  "formation": {
+    "process": "Medium-grade regional metamorphism of pelitic rocks with abundant coarse micas defining schistosity",
+    "environment": "Orogenic belts, continental collision zones",
+    "protolith": "Mudstone, shale, pelitic sediments",
+    "metamorphic_grade": "Medium (garnet to staurolite/kyanite zones)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Muscovite",
+        "percent_min": 20,
+        "percent_max": 50
+      },
+      {
+        "mineral": "Biotite",
+        "percent_min": 5,
+        "percent_max": 30
+      },
+      {
+        "mineral": "Quartz",
+        "percent_min": 15,
+        "percent_max": 40
+      }
+    ],
+    "accessory_minerals": [
+      "Garnet",
+      "Staurolite",
+      "Kyanite",
+      "Plagioclase",
+      "Tourmaline",
+      "Graphite"
+    ]
+  },
+  "texture": {
+    "description": "Strongly schistose rock with continuous sheets of visible mica that glitter and often wrap porphyroblasts",
+    "grain_size": "Medium (1-5 mm)",
+    "fabric": "Lepidoblastic, schistosity",
+    "colour": "Silvery, brown, grey, dark brown"
+  },
+  "physical": {
+    "density": {
+      "min": 2700,
+      "max": 2900,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 3,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2.5,
+      "max": 5,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 25,
+      "max": 130,
+      "unit": "MPa",
+      "note": "Strength strongly depends on mica content and loading direction. Strength is strongly anisotropic: lowest when loaded ~30-60 degrees to foliation (sliding on foliation), highest when loaded parallel or perpendicular; values given for intact rock across orientations."
+    },
+    "tensile_strength": {
+      "min": 2,
+      "max": 15,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 15,
+      "max": 60,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.3,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R2-R4",
+    "weathering_behaviour": "Weathers readily along mica-rich planes to micaceous sandy-silty soil; deep weathering profiles in warm climates",
+    "discontinuities": "Persistent, closely spaced schistosity, often folded; low shear strength on mica films",
+    "engineering_uses": [
+      "Foundations (when sound)",
+      "Fill and aggregate (limited)",
+      "Decorative stone"
+    ],
+    "hazards": [
+      "Slope failure by sliding on foliation (planar/wedge)",
+      "Foliation-parallel sliding in cuts",
+      "Anisotropic deformation in tunnels",
+      "Mica-rich fines reduce aggregate quality"
+    ]
+  },
+  "occurrences": [
+    "New England (USA)",
+    "Scottish Highlands",
+    "Alps",
+    "Himalaya"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}

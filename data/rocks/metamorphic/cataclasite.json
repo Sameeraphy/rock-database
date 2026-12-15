@@ -1,0 +1,109 @@
+{
+  "id": "cataclasite",
+  "name": "Cataclasite",
+  "aliases": [
+    "Fault breccia (cohesive)"
+  ],
+  "class": "metamorphic",
+  "subclass": "fault rock",
+  "formation": {
+    "process": "Brittle fracturing and cataclastic flow in fault zones with later cementation",
+    "environment": "Upper crustal fault zones",
+    "protolith": "Any crystalline or sedimentary rock",
+    "metamorphic_grade": "Very low to low (sub-greenschist)"
+  },
+  "composition": {
+    "major_minerals": [
+      {
+        "mineral": "Fragments of host rock minerals",
+        "percent_min": 30,
+        "percent_max": 90
+      },
+      {
+        "mineral": "Fine matrix (quartz, clay, chlorite)",
+        "percent_min": 10,
+        "percent_max": 70
+      }
+    ],
+    "accessory_minerals": [
+      "Calcite",
+      "Epidote",
+      "Clay minerals",
+      "Zeolites"
+    ]
+  },
+  "texture": {
+    "description": "Cohesive fault rock with angular clasts in finely comminuted matrix",
+    "grain_size": "Variable, from fine to coarse fragments",
+    "fabric": "Massive or weakly foliated",
+    "colour": "Grey, green, brown, red"
+  },
+  "physical": {
+    "density": {
+      "min": 2300,
+      "max": 2800,
+      "unit": "kg/m3"
+    },
+    "porosity": {
+      "min": 0.5,
+      "max": 10,
+      "unit": "%"
+    },
+    "mohs_hardness": {
+      "min": 2,
+      "max": 6,
+      "unit": "Mohs"
+    }
+  },
+  "mechanical": {
+    "ucs": {
+      "min": 5,
+      "max": 150,
+      "unit": "MPa",
+      "note": "Very wide ranges; cementation controls strength."
+    },
+    "tensile_strength": {
+      "min": 0.5,
+      "max": 12,
+      "unit": "MPa"
+    },
+    "youngs_modulus": {
+      "min": 5,
+      "max": 60,
+      "unit": "GPa"
+    },
+    "poissons_ratio": {
+      "min": 0.1,
+      "max": 0.4,
+      "unit": "-"
+    }
+  },
+  "geotechnical": {
+    "isrm_strength_class": "R1-R5",
+    "weathering_behaviour": "Variable; clay-rich matrix may weather to weak soil",
+    "discontinuities": "Associated slip surfaces, shear and gouge-lined fractures",
+    "engineering_uses": [
+      "Generally poor foundation rock",
+      "Fault-zone characterisation"
+    ],
+    "hazards": [
+      "Highly variable strength",
+      "Tunnel collapse, water inflow in fault zones",
+      "Reactivation of faults",
+      "Clay alteration"
+    ]
+  },
+  "occurrences": [
+    "San Andreas Fault",
+    "Alps",
+    "Moine Thrust",
+    "Japan Median Tectonic Line"
+  ],
+  "references": [
+    "Goodman (1989) Introduction to Rock Mechanics",
+    "Winter (2010) Principles of Igneous and Metamorphic Petrology",
+    "Yardley (1989) An Introduction to Metamorphic Petrology",
+    "ISRM Suggested Methods",
+    "Verify values against local test data"
+  ]
+}
